@@ -21,15 +21,55 @@ Natural writing can be formal, technical, precise, warm, concise, detailed, or c
 
 ## How to use it
 
+This guide is designed to supplement existing brand voice, editorial, and AI agent instructions. It can be adopted in several ways, depending on the tools and workflows you use.
+
 ### For people
 
-Read the full guide, then adapt it to your context. Keep your existing brand and editorial rules where they are more specific. Use the checklist when reviewing important or externally published writing.
+Read `HUMAN_WRITING_STYLE_GUIDE.md` to understand the principles and recommendations. Use `EXAMPLES.md` to see how they apply in practice and `EDITORIAL_CHECKLIST.md` when reviewing important or externally published writing.
+
+Adapt the guidance to your audience, organization, and existing editorial standards. The goal is to improve writing quality without making every author sound alike.
 
 ### For AI agents
 
-Add the contents of `AGENT_INSTRUCTIONS.md` to your project instructions, or copy the file into the location your agent reads. The included [`AGENTS.md`](AGENTS.md) is a ready-to-use project instruction entry point. Where possible, make the full guide and checklist available to the agent as reference material.
+The repository includes dedicated instructions and reference material for AI writing agents. Choose the integration method that best fits your environment.
 
-If an organization has its own voice guide, provide both. The brand guide defines the organization's voice; this resource helps avoid common formulaic writing habits.
+**Option 1: Add the guide to a project repository**
+
+For coding agents and other tools that recognize `AGENTS.md`:
+
+1. Copy `AGENTS.md` into the root of your project repository.
+2. Copy `AGENT_INSTRUCTIONS.md`, `HUMAN_WRITING_STYLE_GUIDE.md`, `EDITORIAL_CHECKLIST.md`, and `EXAMPLES.md` into the project.
+3. Keep the files together so the agent can follow the instructions and consult the supporting guidance.
+
+The included `AGENTS.md` provides an entry point that directs agents to the relevant files. Agent support for `AGENTS.md` varies by tool, so check the documentation for your particular environment.
+
+**Option 2: Add the instructions to an AI agent's configuration**
+
+For AI tools that support persistent project instructions or custom instructions:
+
+1. Copy the contents of `AGENT_INSTRUCTIONS.md` into the appropriate instruction field.
+2. Upload or otherwise make `HUMAN_WRITING_STYLE_GUIDE.md`, `EDITORIAL_CHECKLIST.md`, and `EXAMPLES.md` available as reference material.
+3. Instruct the agent to consult the full guide when drafting or editing content and use the checklist as a final editorial review.
+
+**Option 3: Reference the guide from existing instructions**
+
+If your AI agent already has project-specific instructions, you can add a short directive referencing this guide rather than replacing or duplicating your existing instructions.
+
+For example:
+
+> Apply the Human Writing Style Guide as a supplement to the existing brand voice and project instructions. Follow `AGENT_INSTRUCTIONS.md`, consult `HUMAN_WRITING_STYLE_GUIDE.md` and `EXAMPLES.md` as needed, and use `EDITORIAL_CHECKLIST.md` for a final review. Preserve the established brand voice and do not mechanically rewrite acceptable prose.
+
+### Working with an existing brand voice
+
+This guide does not replace your organization's brand voice or editorial standards. Provide both sets of instructions to your AI agent.
+
+Your brand guide defines how your organization communicates. The Human Writing Style Guide provides additional guidance for avoiding formulaic, artificial, or unnecessarily theatrical writing habits.
+
+When instructions conflict, follow the precedence rules in `AGENT_INSTRUCTIONS.md`.
+
+### For contributors
+
+Have an idea for improving the guide? Use the **Suggest an Improvement** issue form in the GitHub repository. Specific examples and proposed wording are particularly helpful.
 
 ## Priority model
 
