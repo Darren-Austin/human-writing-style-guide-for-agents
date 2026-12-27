@@ -57,13 +57,13 @@ If your AI agent already has project-specific instructions, you can add a short 
 
 For example:
 
-> Apply the Human Writing Style Guide as a supplement to the existing brand voice and project instructions. Follow `AGENT_INSTRUCTIONS.md`, consult `HUMAN_WRITING_STYLE_GUIDE.md` and `EXAMPLES.md` as needed, and use `EDITORIAL_CHECKLIST.md` for a final review. Preserve the established brand voice and do not mechanically rewrite acceptable prose.
+> Apply the Human Writing Style Guide for Agents as a supplement to the existing brand voice and project instructions. Follow `AGENT_INSTRUCTIONS.md`, consult `HUMAN_WRITING_STYLE_GUIDE.md` and `EXAMPLES.md` as needed, and use `EDITORIAL_CHECKLIST.md` for a final review. Preserve the established brand voice and do not mechanically rewrite acceptable prose.
 
 ### Working with an existing brand voice
 
 This guide does not replace your organization's brand voice or editorial standards. Provide both sets of instructions to your AI agent.
 
-Your brand guide defines how your organization communicates. The Human Writing Style Guide provides additional guidance for avoiding formulaic, artificial, or unnecessarily theatrical writing habits.
+Your brand guide defines how your organization communicates. The Human Writing Style Guide for Agents provides additional guidance for avoiding formulaic, artificial, or unnecessarily theatrical writing habits.
 
 When instructions conflict, follow the precedence rules in `AGENT_INSTRUCTIONS.md`.
 
@@ -95,7 +95,7 @@ This guide is licensed under [Creative Commons Attribution 4.0 International (CC
 
 When sharing or adapting this guide, the preferred attribution is:
 
-> **Human Writing Style Guide** by Darren Austin.
+> **Human Writing Style Guide for Agents** by Darren Austin.
 > Source: https://github.com/Darren-Austin/human-writing-style-guide-for-agents
 > Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
