@@ -1,47 +1,70 @@
 # Editorial Checklist
 
-Use this checklist as a final review of completed writing. It is intended for human editors and AI agents. Review the whole piece, correct meaningful issues, and preserve effective writing.
+Use this checklist as a final review of edited or newly drafted writing. It is intended for human editors and AI agents. Review the whole piece, correct meaningful issues, and preserve effective writing. This is a quality-control aid, not a mechanical instruction to rewrite every item.
 
-## A. High-priority review
+## A. Pass/fail evaluation: essential checks
 
-- [ ] **Formulaic contrast:** Have I removed formulaic “It's not X; it's Y,” “It's not just X; it's Y,” and similar constructions? If a distinction matters, have I stated it directly and specifically?
-- [ ] **Manufactured drama:** Have I removed rhetorical reversals, artificial revelations, or punchlines that add drama without adding meaning?
-- [ ] **Punchiness:** Are short emphatic sentences serving a real purpose, rather than repeatedly creating a promotional or theatrical rhythm?
-- [ ] **Fragments:** Have I removed clusters of standalone fragments used for dramatic effect? Are any remaining fragments appropriate to the format and voice? An occasional short fragment can work as a heading; in a longer piece, keep this to one or two at most, and use them only when they add value.
-- [ ] **Headings:** Do headings describe the actual content rather than act as slogans, taglines, or marketing claims?
-- [ ] **“Actually”:** Have I reviewed each use and deleted it where it adds no meaning or sounds corrective or condescending?
+For AI-assisted editing, mark each applicable check **PASS**, **FAIL**, or **NOT ASSESSABLE**. Fix failures that can be resolved from the source and instructions, then repeat the review. If something cannot be assessed, explain what is missing; do not guess.
 
-## B. Clarity and economy
+- [ ] **Meaning and factual integrity — PASS/FAIL:** Does the revision preserve the source's meaning, supported facts, claims, numbers, names, dates, qualifications, and level of certainty? Has it avoided unsupported additions?
+- [ ] **Voice preservation — PASS/FAIL:** Would the author recognize the revised writing as their own? Does it retain appropriate vocabulary, cadence, personality, and formality?
+- [ ] **Brand and task fit — PASS/FAIL:** Does it follow the user's requirements, audience, format, and supplied brand or editorial guidance?
+- [ ] **Minimum effective editing — PASS/FAIL:** Were changes limited to genuine improvements? Were effective sentences and deliberate stylistic choices left intact?
+- [ ] **Clarity and coherence — PASS/FAIL:** Can the intended reader follow the argument, sequence, and required action?
+- [ ] **Pattern review — PASS/FAIL:** Have clear instances of the guide's patterns been addressed without relying on phrase matching alone?
+- [ ] **No overcorrection — PASS/FAIL:** Has the edit avoided flattening the writing, making it artificially casual, or replacing one formula with another?
+- [ ] **Evidence and uncertainty — PASS/FAIL:** Are claims and attributions supported? Are facts, interpretations, recommendations, and assumptions distinguishable where necessary?
+- [ ] **Completeness — PASS/FAIL:** Does the response include the requested deliverable and retain material content?
 
-- [ ] Is the purpose clear early in the piece?
-- [ ] Does each section add information or analysis rather than restate an earlier point?
-- [ ] Have I removed repeated explanations, redundant summaries, and unnecessary introductions or conclusions?
-- [ ] Is the document structured according to its length and purpose, without excessive sectioning?
-- [ ] Are transitions useful, rather than automatic filler?
+## B. High-priority pattern review
+
+- [ ] **Formulaic contrast:** Have predictable “It's not X; it's Y” constructions and close variations been removed when they add no necessary distinction?
+- [ ] **Manufactured drama:** Have rhetorical reversals, faux revelations, staged question-and-answer pairs, and artificial punchlines been removed where they add no meaning?
+- [ ] **Throat-clearing and faux insight:** Have setups such as “Here's the thing” or “What nobody tells you” been removed when they delay the point?
+- [ ] **Colon reveals:** Are colons being used to introduce lists, explanations, labels, and quotations rather than repeatedly staging dramatic reveals?
+- [ ] **Importance puffery:** Have unsupported claims of significance been replaced with specific events, evidence, or consequences?
+- [ ] **Superficial commentary:** Have trailing interpretations been removed or replaced with a concrete explanation?
+- [ ] **Vague attribution:** Have claims such as “experts agree” been tied to identifiable sources or appropriately qualified?
+- [ ] **Synonym cycling:** Are people, products, teams, and concepts named consistently?
+- [ ] **Interpretive metadiscourse:** Have redundant instructions about what the reader should notice or think been removed?
+- [ ] **Fragments and punchiness:** Have clusters of dramatic fragments been removed? One or two short fragment headings in a longer piece may be appropriate.
+- [ ] **Headings and endings:** Do headings describe their content? Does the ending provide a useful conclusion or next step rather than a fake-profound kicker or redundant recap?
+- [ ] **“Actually”:** Has each use been reviewed and removed where it adds no meaning or sounds condescending?
+
+## C. Clarity, structure, and economy
+
+- [ ] Is the purpose clear early enough for the format?
+- [ ] Does each section add information or analysis rather than repeat an earlier point?
+- [ ] Is the structure proportionate to the length and purpose?
+- [ ] Are transitions useful rather than automatic filler?
 - [ ] Are examples, caveats, and background included because the reader needs them?
 - [ ] Are calls to action concrete where an action is required?
+- [ ] Does sentence and paragraph rhythm follow the ideas rather than repeat a template?
 
-## C. Naturalness and voice
+## D. Naturalness, vocabulary, and voice
 
-- [ ] Does the cadence follow the ideas, rather than repeating the same sentence and paragraph pattern?
-- [ ] Have I avoided forcing every point into a three-part list or parallel construction?
-- [ ] Is vocabulary appropriate to the audience? Have I kept useful technical or industry terms and professional words (including terms such as “robust,” “landscape,” “leverage,” “underscore,” “foster,” and “compelling”) when they add value, while avoiding unnecessary repetition or vague usage?
-- [ ] Have I avoided jargon or inflated language where a concrete description would be clearer?
-- [ ] Is the level of formality appropriate? Have I avoided making professional writing artificially casual?
-- [ ] Does the writing retain the author's personality and the applicable brand voice?
+- [ ] Is vocabulary appropriate to the audience? Retain useful professional words such as “robust,” “landscape,” “leverage,” “underscore,” “foster,” and “compelling” when they accurately express the intended meaning.
+- [ ] Have vague or inflated claims been replaced with concrete descriptions where that improves clarity?
+- [ ] Have valid punctuation and structures been retained when useful? Em dashes, semicolons, parallel construction, bullets, and three-part lists are not automatically problems.
+- [ ] Is the level of formality appropriate? Has professional writing been kept professional rather than made artificially casual?
+- [ ] Does the writing retain the author's personality and applicable brand voice?
 
-## D. Accuracy and responsibility
+## E. Accuracy and responsibility
 
-- [ ] Are factual claims supported by the source material or reliable evidence?
+- [ ] Are factual claims supported by source material or reliable evidence?
 - [ ] Does the wording distinguish facts, interpretations, recommendations, and assumptions where necessary?
-- [ ] Does the level of confidence match the available evidence?
-- [ ] Have I preserved material qualifications, limitations, and nuance?
-- [ ] Have I avoided adding unsupported promises, commitments, statistics, or claims?
+- [ ] Does confidence match the available evidence?
+- [ ] Have material qualifications, limitations, and nuance been preserved?
+- [ ] Have unsupported promises, statistics, citations, and commitments been avoided?
 
-## E. Final read
+## F. Final reader test
 
-- [ ] Read the piece once as the intended reader. Is anything distracting, repetitive, vague, or needlessly elaborate?
-- [ ] Have I made targeted improvements rather than rewriting every sentence?
-- [ ] Does the finished piece sound appropriate to its author, audience, purpose, and format?
+- [ ] Is anything distracting, repetitive, vague, or needlessly elaborate?
+- [ ] Have edits been targeted rather than applied uniformly?
+- [ ] Does the finished piece suit its author, audience, purpose, and format?
 
-**Completion standard:** All high-priority issues should be addressed. Lower-priority items should be changed only when the revision improves the piece. A checked list is not a reason to flatten distinctive or effective writing.
+## Completion rule
+
+For editing work, all applicable essential checks in Section A should pass before delivery, except items genuinely not assessable. Resolve material pattern issues in Section B. Change lower-priority items only when the revision improves the writing.
+
+For detection-only work, do not edit the submitted text. Report specific findings with short quotations and explanations. Do not assign an AI-authorship score or claim that stylistic patterns prove AI authorship.
