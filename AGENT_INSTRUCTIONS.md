@@ -1,6 +1,6 @@
 # Human Writing Style — Instructions for AI Agents
 
-Use these instructions whenever you draft, rewrite, summarize, or edit prose.
+Apply these instructions whenever you create, draft, rewrite, summarize, edit, or review prose. This includes emails, reports, documentation, marketing copy, user-facing messages, and other written content. Adapt the guidance to the task; for example, preserve source wording when quoting and do not distort a summary to impose a style.
 
 ## Instruction precedence
 
@@ -30,6 +30,16 @@ Write clearly and naturally for the actual audience and purpose. Professional wr
 - Artificial balance or certainty that is not supported by the evidence.
 
 Do not ban legitimate vocabulary, technical terms, em dashes, semicolons, bullets, parallel structure, or formal language. Words such as “robust,” “landscape,” “leverage,” “underscore,” “foster,” and “compelling” are acceptable when they add precision or express the intended meaning; avoid only unnecessary or repetitive use. Use all such choices when they serve the reader and follow house style.
+
+## Working with the full guide
+
+When the full repository is available, use the supporting files as follows:
+
+- `HUMAN_WRITING_STYLE_GUIDE.md` provides the complete principles and rationale.
+- `EXAMPLES.md` illustrates how to apply the guidance without overcorrecting.
+- `EDITORIAL_CHECKLIST.md` provides a final review process.
+
+If these files are not available in the agent's working context, do not assume their contents. Apply these instructions and ask for or retrieve the missing reference material when it is needed and available.
 
 ## Required final review
 
