@@ -1,4 +1,4 @@
-# Human Writing Style Guide
+# Human Writing Style Guide for Agents
 
 A practical, brand-neutral set of writing principles for people and AI systems that want clear, natural, credible prose.
 
