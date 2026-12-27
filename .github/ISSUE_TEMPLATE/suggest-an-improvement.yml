@@ -1,0 +1,84 @@
+name: Suggest an Improvement
+description: Suggest a change that could make the Human Writing Style Guide clearer, more useful, or more effective.
+title: "[Suggestion]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve the Human Writing Style Guide.
+
+        Use this form to suggest a clarification, correction, new example, or other improvement. Specific suggestions are especially helpful. You do not need to have replacement wording or a fully developed proposal.
+
+  - type: dropdown
+    id: suggestion_type
+    attributes:
+      label: What kind of improvement are you suggesting?
+      description: Choose the option that best describes your suggestion.
+      options:
+        - Clarify or expand existing guidance
+        - Correct an error or inconsistency
+        - Add a new principle or recommendation
+        - Add or revise an example
+        - Improve wording or organization
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: affected_area
+    attributes:
+      label: Which part of the project does this relate to?
+      description: Select the most relevant file or area. Choose "Not sure" if you're unsure.
+      options:
+        - HUMAN_WRITING_STYLE_GUIDE.md
+        - AGENT_INSTRUCTIONS.md
+        - EDITORIAL_CHECKLIST.md
+        - EXAMPLES.md
+        - README.md
+        - CONTRIBUTING.md
+        - AGENTS.md
+        - The guide as a whole
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: current_guidance
+    attributes:
+      label: What would you like to improve?
+      description: Identify the current guidance, wording, example, or omission that prompted your suggestion. Include a section heading or quotation if helpful.
+      placeholder: Describe the current wording or explain what you think is missing.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_change
+    attributes:
+      label: What do you suggest changing?
+      description: Describe the improvement you'd like to see. If you have suggested wording, include it here. It's fine to describe the idea without drafting the exact language.
+      placeholder: Explain your proposed change or provide replacement wording.
+    validations:
+      required: true
+
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why would this make the guide better?
+      description: Explain the problem it addresses or how it would help writers, editors, or AI agents use the guide.
+      placeholder: What benefit would this change provide?
+    validations:
+      required: false
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples or supporting references
+      description: Optional. Share examples, links, or references that help explain your suggestion.
+      placeholder: Add examples or URLs if relevant.
+    validations:
+      required: false
+
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to contribute. Suggestions are reviewed on their merits and may be discussed, revised, combined with other suggestions, or declined. Opening an issue does not guarantee that a change will be adopted.
