@@ -10,18 +10,19 @@ Good contributions make the guide more accurate, practical, clear, and useful ac
 - Adding an example that demonstrates a common writing problem and a context-appropriate revision.
 - Identifying an unintended bias toward a particular industry, region, format, or level of formality.
 - Improving guidance for human editors or AI agents.
+- Adding a pattern that is useful to recognize without turning the guide into a phrase blacklist.
+- Improving the Edit or Detect workflows or their evaluation criteria.
 - Removing redundant or overly prescriptive material.
 
 ## Principles to preserve
 
-Contributions should preserve the guide's purpose:
-
 - The guide supplements brand-specific voice and editorial guidance; it does not replace it.
 - Natural writing may be formal, technical, sophisticated, or conversational.
 - Avoid formulaic rhetorical contrasts, slogan-like headings, artificial punchiness, and repeated dramatic fragments. An occasional short fragment may be suitable as a heading, but should be rare (one or two in a longer piece at most).
-- Treat other stylistic techniques and vocabulary contextually. Do not prohibit legitimate tools or professional terms merely because they are sometimes overused. Words such as “robust,” “landscape,” “leverage,” “underscore,” “foster,” and “compelling” are acceptable when useful; discourage only unnecessary or repetitive use.
+- Treat stylistic techniques and vocabulary contextually. Words such as “robust,” “landscape,” “leverage,” “underscore,” “foster,” and “compelling” are acceptable when useful.
 - Preserve the author's intent, personality, and meaning.
-- Prefer concrete guidance and examples over broad claims about what all human writing must sound like.
+- Do not claim that stylistic patterns prove that a passage was written by AI.
+- Prefer concrete guidance and examples over universal claims about how human writing must sound.
 
 ## Proposing a change
 
@@ -32,7 +33,7 @@ Contributions should preserve the guide's purpose:
 
 ## Editorial standard
 
-Read proposed changes against the full guide and the editorial checklist. The guide should remain useful and concise enough to apply. Do not add rules simply to make the document longer or more exhaustive.
+Read proposed changes against the full guide and editorial checklist. Keep the guide useful and concise enough to apply. Any new pattern should be framed as a tendency to assess, not a phrase blacklist.
 
 ## License
 
