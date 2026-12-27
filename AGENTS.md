@@ -7,7 +7,8 @@ This file is the entry point for AI agents working with written content in this 
 1. Read and follow [`AGENT_INSTRUCTIONS.md`](AGENT_INSTRUCTIONS.md) when drafting, rewriting, summarizing, editing, or reviewing prose.
 2. Consult [`HUMAN_WRITING_STYLE_GUIDE.md`](HUMAN_WRITING_STYLE_GUIDE.md) for the full principles and explanations.
 3. Use [`EXAMPLES.md`](EXAMPLES.md) to understand how the guidance applies in practice.
-4. Before delivering completed writing, review it using [`EDITORIAL_CHECKLIST.md`](EDITORIAL_CHECKLIST.md).
+4. Before delivering edited writing, review it using [`EDITORIAL_CHECKLIST.md`](EDITORIAL_CHECKLIST.md).
+5. When installed and supported by the agent, use the [Human Writing Style skill](skills/human-writing-style/SKILL.md) for the Edit or Detect workflow and its pass/fail evaluation.
 
 Keep these files together and available to the agent. If one or more supporting files are unavailable, follow the instructions and checklist content that is available; do not claim to have consulted files you cannot access.
 
