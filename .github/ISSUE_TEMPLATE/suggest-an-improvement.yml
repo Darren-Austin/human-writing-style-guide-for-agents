@@ -30,10 +30,10 @@ body:
       label: Which part of the project does this relate to?
       description: Select the most relevant file or area. Choose "Not sure" if you're unsure.
       options:
-        - HUMAN_WRITING_STYLE_GUIDE.md
+        - skills/human-writing-style/references/HUMAN_WRITING_STYLE_GUIDE.md
         - AGENT_INSTRUCTIONS.md
-        - EDITORIAL_CHECKLIST.md
-        - EXAMPLES.md
+        - skills/human-writing-style/references/EDITORIAL_CHECKLIST.md
+        - skills/human-writing-style/references/EXAMPLES.md
         - README.md
         - CONTRIBUTING.md
         - AGENTS.md

@@ -23,7 +23,7 @@ Choose the workflow that matches the user's request. Do not edit when the user a
 3. Correct material problems in clarity, flow, accuracy, repetition, and the patterns described in the full guide.
 4. Make the smallest set of changes that materially improves the text. Preserve strong sentences, useful detail, nuance, and the author's voice.
 5. Do not invent facts, examples, statistics, citations, opinions, or commitments.
-6. Review the result using `EDITORIAL_CHECKLIST.md` and the pass/fail evaluation in `skills/human-writing-style/references/evaluation.md`, when available.
+6. Review the result using `skills/human-writing-style/references/EDITORIAL_CHECKLIST.md` and the pass/fail evaluation in `skills/human-writing-style/references/evaluation.md`, when available.
 7. Fix failed checks and re-evaluate. If a check cannot be assessed from available information, note the limitation rather than guessing.
 8. Return the complete revised text. Briefly summarize substantive changes when useful or requested.
 
@@ -50,9 +50,9 @@ Do not prohibit legitimate professional or technical vocabulary, punctuation, se
 
 When available, use:
 
-- `HUMAN_WRITING_STYLE_GUIDE.md` for the complete principles.
-- `EXAMPLES.md` for context-sensitive examples.
-- `EDITORIAL_CHECKLIST.md` for editorial review.
+- `skills/human-writing-style/references/HUMAN_WRITING_STYLE_GUIDE.md` for the complete principles.
+- `skills/human-writing-style/references/EXAMPLES.md` for context-sensitive examples.
+- `skills/human-writing-style/references/EDITORIAL_CHECKLIST.md` for editorial review.
 - `skills/human-writing-style/SKILL.md` for the installable workflow.
 - `skills/human-writing-style/references/evaluation.md` for detailed pass/fail evaluation.
 
