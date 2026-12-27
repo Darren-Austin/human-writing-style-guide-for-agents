@@ -136,6 +136,24 @@ A genuine question can engage the reader or introduce an issue. A sequence of qu
 
 Parentheses can keep useful qualifications close to the relevant point. Too many asides interrupt the main line of thought. Move essential information into the sentence; remove details that are not needed by the reader.
 
+### 3.18 Additional patterns that can make writing feel AI-generated
+
+The following patterns are worth checking because they can create an impression of manufactured insight, emphasis, or authority. They are not banned strings. Evaluate their function, accuracy, frequency, and fit with the author's voice.
+
+- **Throat-clearing and stage-setting openers:** “Here's the thing,” “Let me be clear,” “I'll be honest,” and “The uncomfortable truth is.” These can delay the point or manufacture intimacy and authority. Remove them when the sentence works better without the setup; retain a natural spoken introduction when it reflects the author's voice or adds context.
+- **Faux-insight setups:** “What most people get wrong,” “What nobody tells you,” and “The part everyone misses.” State the claim directly and provide its reasoning or evidence.
+- **Colon reveals:** A label followed by a short dramatic reveal (“The best part: it learns.”) can stage ordinary information. Use colons naturally for lists, labels, explanations, and quotations; avoid repeating them as suspense devices.
+- **Importance puffery:** “Marks a pivotal moment,” “stands as a testament,” “plays a vital role,” or “underscores its significance” may declare importance instead of explaining what happened or why it matters. Prefer the event, result, evidence, or consequence.
+- **Superficial interpretive commentary:** Trailing phrases such as “highlighting the team's commitment,” “reflecting a broader shift,” or “showcasing the importance” may claim significance without evidence. Explain the actual mechanism or consequence, or remove the commentary.
+- **Interpretive metadiscourse:** “That last part matters more than it sounds,” “The key point is,” “As you can see,” and redundant “In other words” can tell readers how to interpret a point without advancing it. Keep signposting when it genuinely improves comprehension.
+- **Unsupported or vague attribution:** “Experts agree,” “studies show,” “industry reports suggest,” or “many believe” imply evidence without identifying it. Name the source and provide context, or qualify the claim when the source is unavailable. Never invent support.
+- **Synonym cycling:** Repeatedly changing the name of the same person, product, team, or concept merely to avoid repetition can reduce clarity. Use accurate terminology consistently.
+- **Negative-list drama:** “Not a tool. Not a platform. A movement.” and “No delays. No confusion. No compromise.” use negation and fragments to manufacture emphasis. State the category, outcome, or limitation directly unless the format intentionally calls for a slogan.
+- **Fake-profound endings and unnecessary kickers:** A final metaphor, aphorism, or mic-drop sentence can make a piece feel artificially conclusive when it adds no meaning. End on the last useful fact, implication, takeaway, or next action. A memorable close is appropriate when authentic to the author and earned by the content.
+- **Generic summary endings:** A closing paragraph that repeats the introduction or lists the same points again may add little. Summarize when the length, audience, or purpose calls for it.
+- **Mechanical formatting patterns:** Emoji in headings, bold emphasis scattered through ordinary sentences, excessive bullets, and headings over very short sections can become decorative habits. Use formatting to help readers navigate information.
+- **Stock rhetorical question-and-answer pairs:** “The question? Trust.” or “So what's the answer? Better communication.” can sound like promotional copy. Use a direct statement or genuine question when it helps readers follow the reasoning.
+
 ### Priority 3: Follow context, audience, and house style
 
 These choices are not problems in themselves. Do not remove them automatically because AI-generated writing sometimes overuses them.
