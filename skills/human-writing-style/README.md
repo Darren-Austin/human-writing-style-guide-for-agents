@@ -21,4 +21,4 @@ You can also ask a supported coding agent to install the skill from:
 
 The skill instructions are in `SKILL.md`. The detailed evaluation is in `references/evaluation.md`.
 
-The skill supplements brand and project instructions; it does not replace them. For full rationale and context, retain access to the repository's main guide, examples, and editorial checklist.
+The skill supplements brand and project instructions; it does not replace them. The main guide, examples, and editorial checklist are in `references/` and install with the skill.

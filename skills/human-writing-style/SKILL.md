@@ -52,9 +52,9 @@ Use the evaluation reference and repository editorial checklist when available. 
 
 ## Reference material
 
-- `../../HUMAN_WRITING_STYLE_GUIDE.md`
-- `../../EXAMPLES.md`
-- `../../EDITORIAL_CHECKLIST.md`
+- `references/HUMAN_WRITING_STYLE_GUIDE.md`
+- `references/EXAMPLES.md`
+- `references/EDITORIAL_CHECKLIST.md`
 - `references/evaluation.md`
 
 If reference files are unavailable in the installed environment, apply these skill instructions and do not claim to have read unavailable content.

@@ -12,10 +12,10 @@ Natural writing can be formal, technical, precise, warm, concise, detailed, or c
 
 ## Files in this repository
 
-- [`HUMAN_WRITING_STYLE_GUIDE.md`](HUMAN_WRITING_STYLE_GUIDE.md) — full principles and additional pattern guidance.
+- [`HUMAN_WRITING_STYLE_GUIDE.md`](skills/human-writing-style/references/HUMAN_WRITING_STYLE_GUIDE.md) — full principles and additional pattern guidance.
 - [`AGENT_INSTRUCTIONS.md`](AGENT_INSTRUCTIONS.md) — concise instructions with separate Edit and Detect workflows.
-- [`EDITORIAL_CHECKLIST.md`](EDITORIAL_CHECKLIST.md) — pass/fail quality review.
-- [`EXAMPLES.md`](EXAMPLES.md) — context-sensitive examples.
+- [`EDITORIAL_CHECKLIST.md`](skills/human-writing-style/references/EDITORIAL_CHECKLIST.md) — pass/fail quality review.
+- [`EXAMPLES.md`](skills/human-writing-style/references/EXAMPLES.md) — context-sensitive examples.
 - [`AGENTS.md`](AGENTS.md) — entry point for agents that recognize this convention.
 - [`skills/human-writing-style/SKILL.md`](skills/human-writing-style/SKILL.md) — installable Agent Skills package.
 - [`skills/human-writing-style/references/evaluation.md`](skills/human-writing-style/references/evaluation.md) — detailed pass/fail evaluation.
@@ -53,7 +53,7 @@ The Skills CLI and each agent have their own compatibility and discovery require
 For coding agents that recognize `AGENTS.md`:
 
 1. Copy `AGENTS.md` into the root of your project.
-2. Copy `AGENT_INSTRUCTIONS.md`, `HUMAN_WRITING_STYLE_GUIDE.md`, `EDITORIAL_CHECKLIST.md`, and `EXAMPLES.md` into the project.
+2. Copy `AGENT_INSTRUCTIONS.md` and the `skills/human-writing-style/` folder into the project, keeping the same paths.
 3. Keep the files together so the agent can consult the full guidance.
 
 #### Option 3: Configure an agent manually
@@ -93,6 +93,8 @@ The purpose is to improve writing without replacing one formula with another.
 Use the **Suggest an Improvement** issue form to propose clarifications, examples, corrections, or new patterns. Specific examples and proposed wording are especially helpful.
 
 ## Attribution
+
+Some of the AI writing patterns added after the initial release, including throat-clearing openers, faux-insight setups, colon reveals, importance puffery, vague attribution and synonym cycling, were informed by [no-ai-slop](https://github.com/petergyang/no-ai-slop) by Peter Yang (MIT License). A few example phrases come from that project; see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
 This guide is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it, including commercially, with appropriate credit, a link to the license, and an indication of changes. Attribution must not imply endorsement.
 
