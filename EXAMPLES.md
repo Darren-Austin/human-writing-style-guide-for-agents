@@ -26,7 +26,128 @@ These examples are illustrative. The alternatives are not universal templates; c
 
 **Why:** The revision identifies the practical issue without staging a revelation.
 
-## 3. Punchy fragments
+
+## 3. Throat-clearing opener
+
+**Avoid**
+
+> Here's the thing: the team still has to enter the same information twice.
+
+**Prefer**
+
+> The team still has to enter the same information twice.
+
+**Why:** The opener delays a straightforward point. Keep a personal aside when it adds context or expresses the author's natural voice.
+
+## 4. Faux-insight setup
+
+**Avoid**
+
+> What nobody tells you is that the approval process takes three days.
+
+**Prefer**
+
+> The approval process usually takes three days.
+
+**Why:** State the information directly. Claims about what others do or do not know need a reason and should not be generic setups.
+
+## 5. Colon reveal
+
+**Avoid**
+
+> The best part: the report builds itself.
+
+**Prefer**
+
+> The report is generated automatically from the approved entries.
+
+**Why:** The revised sentence explains what happens without staging a reveal. Colons remain useful for lists, labels, explanations, and quotations.
+
+## 6. Importance puffery
+
+**Avoid**
+
+> The launch marks a pivotal moment for the company's commitment to operational excellence.
+
+**Prefer**
+
+> The launch is the company's first product that combines scheduling and billing.
+
+**Why:** Give the reader a concrete fact instead of declaring an event important.
+
+## 7. Superficial interpretive commentary
+
+**Avoid**
+
+> The update adds shared calendars, highlighting the team's commitment to collaboration.
+
+**Prefer**
+
+> The update adds shared calendars so team members can see assignments and availability in one place.
+
+**Why:** Explain the actual benefit rather than assigning a broad motive to the feature.
+
+## 8. Vague attribution
+
+**Avoid**
+
+> Experts agree that this is the best approach.
+
+**Prefer**
+
+> The project team selected this approach because it meets the stated security requirements and can be implemented within the current budget.
+
+**Why:** Identify the decision-makers and reasons. For external research, cite the actual source rather than inventing consensus.
+
+## 9. Interpretive metadiscourse
+
+**Avoid**
+
+> That last point matters more than it sounds.
+
+**Prefer**
+
+> The final approval is required before the payment can be released.
+
+**Why:** Explain the consequence rather than instructing the reader how much importance to assign to it.
+
+## 10. Synonym cycling
+
+**Avoid**
+
+> The Onboarding Portal stores employee records. The platform also tracks training. The system sends reminders.
+
+**Prefer**
+
+> The onboarding portal stores employee records, tracks training, and sends reminders.
+
+**Why:** Reusing a clear name is better than rotating through near-synonyms that may imply different systems.
+
+## 11. Negative-list drama
+
+**Avoid**
+
+> No delays. No confusion. No more missed handoffs.
+
+**Prefer**
+
+> The shared schedule shows current assignments and alerts the team when a handoff is overdue.
+
+**Why:** Explain the mechanism rather than relying on dramatic fragments.
+
+## 12. Fake-profound ending
+
+**Avoid**
+
+> The future of teamwork starts with a single shared calendar.
+
+**Prefer**
+
+> Team leads can now see schedule changes as soon as they are made.
+
+**Why:** End on the concrete result rather than an unsupported slogan.
+
+## 13. Punchy fragments
 
 **Avoid**
 
@@ -42,7 +163,7 @@ These examples are illustrative. The alternatives are not universal templates; c
 
 A short fragment can occasionally work as a heading when it is clear and fits the author's voice. In a longer piece, one or two such headings may be acceptable. For example, “Before You Begin” can be a useful heading in an instructional guide. Do not turn every section heading into a punchy fragment or tagline.
 
-## 4. Slogan-like headings
+## 14. Slogan-like headings
 
 **Avoid**
 
@@ -54,7 +175,7 @@ A short fragment can occasionally work as a heading when it is clear and fits th
 
 **Why:** The revised heading tells readers what the section covers.
 
-## 5. Unnecessary “actually”
+## 15. Unnecessary “actually”
 
 **Avoid**
 
@@ -66,7 +187,7 @@ A short fragment can occasionally work as a heading when it is clear and fits th
 
 **Why:** “Actually” adds no useful meaning and may sound as though the writer is correcting an assumption.
 
-## 6. Repeating the same thesis
+## 16. Repeating the same thesis
 
 **Avoid**
 
@@ -78,7 +199,7 @@ A short fragment can occasionally work as a heading when it is clear and fits th
 
 **Why:** The revision states the benefit once and makes the practical consequence clear.
 
-## 7. Generic opening
+## 17. Generic opening
 
 **Avoid**
 
@@ -90,7 +211,7 @@ A short fragment can occasionally work as a heading when it is clear and fits th
 
 **Why:** The revised opening begins with the specific issue relevant to the document.
 
-## 8. Over-structured short content
+## 18. Over-structured short content
 
 **Avoid**
 
@@ -102,7 +223,7 @@ A short introduction followed by a compact list of the changes and a clear next 
 
 **Why:** Structure should help readers navigate the content. It should not be added automatically.
 
-## 9. Forced three-part construction
+## 19. Forced three-part construction
 
 **Avoid**
 
@@ -114,7 +235,7 @@ A short introduction followed by a compact list of the changes and a clear next 
 
 **Why:** The revision replaces generic praise with a verifiable description. A three-part list is fine when the three items are real and useful; it should not be used merely to create a polished-sounding phrase.
 
-## 10. Vague or inflated business language
+## 20. Vague or inflated business language
 
 **Avoid**
 
@@ -126,7 +247,7 @@ A short introduction followed by a compact list of the changes and a clear next 
 
 **Why:** The revision names the action and result instead of relying on broad promotional language. Professional terms such as “robust,” “landscape,” “leverage,” “underscore,” “foster,” and “compelling” are not problems in themselves. Use them when they accurately express an idea or are familiar to the intended audience; avoid repeating them as decoration or using them where a more specific description would be clearer.
 
-## 11. Artificially balanced statement
+## 21. Artificially balanced statement
 
 **Avoid**
 
@@ -138,7 +259,7 @@ A short introduction followed by a compact list of the changes and a clear next 
 
 **Why:** The revision identifies the actual trade-off instead of adding a generic statement of balance.
 
-## 12. Unnecessary conclusion
+## 22. Unnecessary conclusion
 
 **Avoid**
 
