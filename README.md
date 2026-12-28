@@ -6,7 +6,7 @@ This resource **supplements an existing brand voice, editorial policy, or style 
 
 ## Why I created this
 
-AI agents can be helpful writing tools, but they need guardrails to avoid the common (and annoying) patterns most LLMs fall into. Peter Yang's [no-ai-slop](https://github.com/petergyang/no-ai-slop) skill has been super helpful for this, but I often found it too strict about terms and patterns that have a legitimate place in good human writing. I also wanted a skill that would work alongside my business's brand voice and style guide, so I created the Human Writing Style Guide for Agents.
+AI agents can be helpful tools for writing, but they need guardrails to avoid the common (and annoying) patterns most LLMs fall into. Peter Yang's [no-ai-slop](https://github.com/petergyang/no-ai-slop) skill has been super helpful for this, but I often found it too strict about terms and patterns that have a legitimate place in good human writing. I also wanted a skill that would work alongside my business's brand voice and style guide, so I created the Human Writing Style Guide for Agents.
 
 ## The guiding principle
 
