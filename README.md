@@ -96,7 +96,7 @@ Use the **Suggest an Improvement** issue form to propose clarifications, example
 
 Some of the AI writing patterns added after the initial release, including throat-clearing openers, faux-insight setups, colon reveals, importance puffery, vague attribution and synonym cycling, were informed by [no-ai-slop](https://github.com/petergyang/no-ai-slop) by Peter Yang (MIT License). A few example phrases come from that project; see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
-This guide is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it, including commercially, with appropriate credit, a link to the license, and an indication of changes. Attribution must not imply endorsement.
+Copyright © 2026 Darren Austin. The written material in this repository is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it, including commercially, with appropriate credit, a link to the license, and an indication of changes. Attribution must not imply endorsement.
 
 Preferred attribution:
 
