@@ -4,6 +4,10 @@ A practical, brand-neutral set of writing principles for people and AI systems t
 
 This resource **supplements an existing brand voice, editorial policy, or style guide**. It does not prescribe one universal personality, level of formality, vocabulary, or house style. A financial institution, technical team, nonprofit, public agency, and consumer brand should be able to use it alongside its own guidance.
 
+## Why I created this
+
+AI agents can be helpful writing tools, but they need guardrails to avoid the common (and annoying) patterns most LLMs fall into. Peter Yang's [no-ai-slop](https://github.com/petergyang/no-ai-slop) skill has been super helpful for this, but I often found it too strict about terms and patterns that have a legitimate place in good human writing. I also wanted a skill that would work alongside my business's brand voice and style guide, so I created the Human Writing Style Guide for Agents.
+
 ## The guiding principle
 
 > Write to communicate, not to impress. Use natural language, express ideas directly, and let the substance of the writing speak for itself. Avoid unnecessary rhetorical flourishes, artificial emphasis, and predictable writing formulas. Good writing does not need to call attention to itself.
