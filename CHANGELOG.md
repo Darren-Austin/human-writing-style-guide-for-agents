@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## v1.1.0 – 2026-12-27
 
+- Replaced the license summary with the full CC BY 4.0 legal text.
 - Credited Peter Yang's no-ai-slop and added its MIT license notice.
 - Moved the full guide, examples, and checklist into the skill's `references/` folder so they install with the skill.
 - Expanded the guide with additional AI-associated writing patterns, including throat-clearing, faux-insight setups, colon reveals, importance puffery, vague attribution, synonym cycling, and artificial endings.
