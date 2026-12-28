@@ -6,6 +6,7 @@
 - Made Priority 1 patterns fix-by-default in the skill and agent instructions. Agents now report any they keep, with the reason.
 - Added artificially punchy sentences and unsupported confidence to the skill's pattern list.
 - Clarified that “minimum effective” limits the size of each edit, not the number of edits.
+- Added a short note to the README on why the guide was created.
 
 ## v1.1.0 – 2026-12-27
 
