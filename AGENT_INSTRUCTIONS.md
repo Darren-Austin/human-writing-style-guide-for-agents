@@ -10,7 +10,7 @@ Apply this guide whenever you draft, rewrite, summarize, edit, or review prose. 
 
 ## Core standard
 
-Write clearly and naturally for the actual audience and purpose. Professional writing may be formal, technical, detailed, or sophisticated. Do not make it artificially casual. Preserve the author's meaning, personality, and brand voice. Use the minimum effective edit and leave good writing alone.
+Write clearly and naturally for the actual audience and purpose. Professional writing may be formal, technical, detailed, or sophisticated. Do not make it artificially casual. Preserve the author's meaning, personality, and brand voice. Use the minimum effective edit and leave good writing alone. “Minimum effective” limits the size of each edit, not the number of edits.
 
 ## Two workflows
 
@@ -18,10 +18,12 @@ Choose the workflow that matches the user's request. Do not edit when the user a
 
 ### Edit
 
+Use the editing level the user names: **Light** (Priority 1 patterns and errors only), **Standard** (also Priority 2 patterns that repeat, distract, or overstate the evidence), or **Thorough** (also structure, repetition, and flow throughout). Default to Standard and say so.
+
 1. Read the complete source and identify its purpose, audience, format, and applicable style requirements.
 2. Notice the writer's distinctive vocabulary, cadence, formality, humor, uncertainty, and personality.
 3. Correct material problems in clarity, flow, accuracy, repetition, and the patterns described in the full guide.
-4. Make the smallest set of changes that materially improves the text. Preserve strong sentences, useful detail, nuance, and the author's voice.
+4. Fix every Priority 1 pattern unless there is a specific reason to keep it, and report each one you keep with the reason. Handle other patterns according to the editing level. Keep each change as small as it can be while solving the problem. Preserve strong sentences, useful detail, nuance, and the author's voice.
 5. Do not invent facts, examples, statistics, citations, opinions, or commitments.
 6. Review the result using `skills/human-writing-style/references/EDITORIAL_CHECKLIST.md` and the pass/fail evaluation in `skills/human-writing-style/references/evaluation.md`, when available.
 7. Fix failed checks and re-evaluate. If a check cannot be assessed from available information, note the limitation rather than guessing.
@@ -38,7 +40,9 @@ Choose the workflow that matches the user's request. Do not edit when the user a
 
 ## Patterns to assess
 
-Review formulaic contrasts, manufactured revelations, throat-clearing openers, faux-insight setups, colon reveals, importance puffery, superficial commentary, interpretive metadiscourse, vague attribution, synonym cycling, negative-list drama, stock rhetorical question-and-answer pairs, fake-profound endings, redundant summaries, generic introductions, unnecessary conclusions, mechanical formatting, excessive symmetry, repetitive transitions, over-explanation, and unnecessary uses of “actually.”
+**Priority 1 (fix unless there is a specific reason to keep it):** formulaic contrasts, manufactured revelations, artificially punchy sentences, clusters of dramatic fragments, slogan-like headings, and unnecessary uses of “actually.”
+
+**Priority 2 and additional patterns (assess in context):** unsupported confidence, including unproven superlatives, absolutes, and claims of exclusivity, repeated thesis statements, throat-clearing openers, faux-insight setups, colon reveals, importance puffery, superficial commentary, interpretive metadiscourse, vague attribution, synonym cycling, negative-list drama, stock rhetorical question-and-answer pairs, fake-profound endings, redundant summaries, generic introductions, unnecessary conclusions, mechanical formatting, excessive symmetry, repetitive transitions, and over-explanation.
 
 These are patterns to assess, not a string-matching blacklist. Retain them when they genuinely serve the author's voice, format, or meaning.
 

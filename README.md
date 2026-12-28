@@ -80,6 +80,16 @@ Your brand guide defines how your organization communicates. This guide adds edi
 
 **Detect** is for audits and assessments. The agent identifies patterns with quotations and explanations but does not rewrite the text, assign an AI-authorship score, or claim that style proves authorship.
 
+## Editing levels
+
+Name a level when you ask for an edit, such as “do a light edit of this memo.”
+
+- **Light:** Priority 1 patterns and errors only.
+- **Standard (default):** also fixes Priority 2 patterns that repeat, distract, or overstate the evidence.
+- **Thorough:** also tightens structure, repetition, and flow throughout.
+
+At every level, the agent reports any Priority 1 pattern it kept and why.
+
 ## Priority model
 
 1. **Avoid:** patterns that reliably make writing sound artificial, theatrical, or condescending.

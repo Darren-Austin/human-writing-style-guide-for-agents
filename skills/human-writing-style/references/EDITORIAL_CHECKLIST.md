@@ -9,9 +9,9 @@ For AI-assisted editing, mark each applicable check **PASS**, **FAIL**, or **NOT
 - [ ] **Meaning and factual integrity — PASS/FAIL:** Does the revision preserve the source's meaning, supported facts, claims, numbers, names, dates, qualifications, and level of certainty? Has it avoided unsupported additions?
 - [ ] **Voice preservation — PASS/FAIL:** Would the author recognize the revised writing as their own? Does it retain appropriate vocabulary, cadence, personality, and formality?
 - [ ] **Brand and task fit — PASS/FAIL:** Does it follow the user's requirements, audience, format, and supplied brand or editorial guidance?
-- [ ] **Minimum effective editing — PASS/FAIL:** Were changes limited to genuine improvements? Were effective sentences and deliberate stylistic choices left intact?
+- [ ] **Minimum effective editing — PASS/FAIL:** Is each change as small as it can be while solving the problem? This limits the size of edits, not their number. Were effective sentences and deliberate stylistic choices left intact?
 - [ ] **Clarity and coherence — PASS/FAIL:** Can the intended reader follow the argument, sequence, and required action?
-- [ ] **Pattern review — PASS/FAIL:** Have clear instances of the guide's patterns been addressed without relying on phrase matching alone?
+- [ ] **Pattern review — PASS/FAIL:** Has every Priority 1 pattern been fixed, or kept for a stated reason? Have other patterns been handled according to the editing level?
 - [ ] **No overcorrection — PASS/FAIL:** Has the edit avoided flattening the writing, making it artificially casual, or replacing one formula with another?
 - [ ] **Evidence and uncertainty — PASS/FAIL:** Are claims and attributions supported? Are facts, interpretations, recommendations, and assumptions distinguishable where necessary?
 - [ ] **Completeness — PASS/FAIL:** Does the response include the requested deliverable and retain material content?

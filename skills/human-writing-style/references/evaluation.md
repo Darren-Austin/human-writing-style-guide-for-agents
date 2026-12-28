@@ -25,7 +25,7 @@ Fix material failures and repeat the evaluation. Do not change acceptable prose 
 
 ## 3. Editing discipline
 
-10. Were changes limited to improvements that matter to clarity, accuracy, coherence, or reader experience?
+10. Is each change as small as it can be while improving clarity, accuracy, coherence, or reader experience? This limits the size of edits, not their number.
 11. Were strong sentences and useful details left alone?
 12. Has the agent avoided aggressive compression, unnecessary restructuring, and uniform rewriting?
 13. Does the revision avoid replacing one repetitive formula with another?
@@ -33,7 +33,7 @@ Fix material failures and repeat the evaluation. Do not change acceptable prose 
 ## 4. Clarity and pattern review
 
 14. Can the intended reader follow the content and any required action?
-15. Are clear instances of formulaic contrasts, faux revelations, throat-clearing, colon reveals, importance puffery, superficial commentary, vague attribution, synonym cycling, and fake-profound endings addressed where they add no value?
+15. Has every Priority 1 pattern (formulaic contrasts and manufactured revelations, artificially punchy sentences, dramatic fragment clusters, slogan-like headings, unnecessary “actually”) been fixed, or kept for a stated reason? Check section by section, and do not mark this PASS without that list. Are other clear instances of unsupported confidence, repeated thesis statements, faux revelations, throat-clearing, colon reveals, importance puffery, superficial commentary, vague attribution, synonym cycling, and fake-profound endings addressed where they add no value?
 16. Are headings descriptive and proportionate to the document?
 17. Are sentence and paragraph patterns varied naturally, without artificially manufacturing rhythm?
 18. Are formatting, punctuation, lists, and emphasis appropriate to the document and its house style?
