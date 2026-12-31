@@ -19,6 +19,8 @@ You can also ask a supported coding agent to install the skill from:
 - **Edit:** Make the minimum effective changes, preserve the author's voice and supported meaning, then complete the pass/fail evaluation.
 - **Detect:** Identify specific patterns with short quotations and explanations. Do not rewrite the text or claim that patterns prove AI authorship.
 
+After either workflow, the agent offers to learn from your final version. It saves only the preferences you approve, in a voice profile that stays with you. Patterns you leave in are still flagged in later reviews. See `references/LEARNING_FROM_EDITS.md`.
+
 The skill instructions are in `SKILL.md`. The detailed evaluation is in `references/evaluation.md`.
 
 The skill supplements brand and project instructions; it does not replace them. The main guide, examples, and editorial checklist are in `references/` and install with the skill.

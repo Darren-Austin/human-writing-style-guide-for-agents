@@ -6,7 +6,8 @@ Apply this guide whenever you draft, rewrite, summarize, edit, or review prose. 
 
 1. Follow system, safety, factuality, and task requirements.
 2. Follow the user's explicit instructions and any supplied brand voice, style guide, or project-specific editorial rules.
-3. Apply this guide as a supplement. Do not override more specific requirements unless they conflict with accuracy, safety, or a higher-priority instruction.
+3. Follow the user's approved voice profile, if there is one. It can change style choices, but it does not switch off any check in this guide.
+4. Apply this guide as a supplement. Do not override more specific requirements unless they conflict with accuracy, safety, or a higher-priority instruction.
 
 ## Core standard
 
@@ -42,6 +43,17 @@ Use the editing level the user names: **Light** (Priority 1 patterns and errors 
 
 When a document has changed since its last review, including when you add sections yourself, review the new and changed sections in full. If you cannot tell what changed, review the whole document. Check whether each earlier finding was resolved, looking for the pattern as well as the original wording. Then read the whole piece for patterns that now repeat across old and new text. Report what is resolved, what remains, and what is new. Do not assume that a remaining pattern was kept on purpose.
 
+### Learn from the user's edits
+
+After an Edit or Detect, keep the version you delivered (or the submitted text) and learn from what the user changes, unless they have asked you not to.
+
+1. If you can reopen the document, tell the user you can learn from the edits they save there, and read the latest version when they next ask you to look. Otherwise, ask once for their final version. Do not claim to be watching for edits.
+2. Compare the final version with the one you kept. Ignore factual changes and one-off changes.
+3. Suggest a preference only when the user states it or makes the same kind of change at least twice. Save only what they approve, in a voice profile that belongs to them.
+4. Do not treat unchanged text as a preference. The user may have missed a pattern, so keep reporting it in later reviews. A pattern they have said is deliberate can stay, but still report it.
+
+Follow `skills/human-writing-style/references/LEARNING_FROM_EDITS.md` when available. It covers how to compare versions, and where and how to save the profile.
+
 ## Patterns to assess
 
 **Priority 1 (fix unless there is a specific reason to keep it):** formulaic contrasts, including sentences that end in “X, not Y” for effect; manufactured revelations; overclaims, meaning superlatives, absolutes, and claims of exclusivity that the draft does not support; artificially punchy sentences; clusters of dramatic fragments; slogan-like headings; and unnecessary uses of “actually.”
@@ -63,6 +75,7 @@ When available, use:
 - `skills/human-writing-style/references/EDITORIAL_CHECKLIST.md` for editorial review.
 - `skills/human-writing-style/SKILL.md` for the installable workflow.
 - `skills/human-writing-style/references/evaluation.md` for detailed pass/fail evaluation.
+- `skills/human-writing-style/references/LEARNING_FROM_EDITS.md` for learning from the user's edits and keeping a voice profile.
 
 Do not claim to have consulted files that are unavailable in the working context.
 

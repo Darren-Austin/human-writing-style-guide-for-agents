@@ -23,6 +23,7 @@ Natural writing can be formal, technical, precise, warm, concise, detailed, or c
 - [`AGENTS.md`](AGENTS.md) — entry point for agents that recognize this convention.
 - [`skills/human-writing-style/SKILL.md`](skills/human-writing-style/SKILL.md) — installable Agent Skills package.
 - [`skills/human-writing-style/references/evaluation.md`](skills/human-writing-style/references/evaluation.md) — detailed pass/fail evaluation.
+- [`skills/human-writing-style/references/LEARNING_FROM_EDITS.md`](skills/human-writing-style/references/LEARNING_FROM_EDITS.md) — how the agent learns from your edits and keeps a voice profile.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — contribution guidance.
 - [`CHANGELOG.md`](CHANGELOG.md) — project history.
 - [`LICENSE`](LICENSE) — Creative Commons Attribution 4.0 International for the written material.
@@ -97,6 +98,20 @@ Name a level when you ask for an edit, such as “do a light edit of this memo.�
 At every level, the agent reports any overclaim it narrowed, and any Priority 1 pattern it kept and why.
 
 When a document changes after a review, ask the agent to recheck it. It reviews the new and changed sections, checks whether earlier findings were resolved, and looks for patterns that now repeat across the whole piece.
+
+## Learning from your edits
+
+The agent can learn how you write from the changes you make after a review.
+
+1. **Finish the document.** If you edit it somewhere the agent can open, such as a shared artifact or a connected folder, save your changes there. Otherwise, the agent asks you to share your final version.
+2. **The agent compares the versions.** It looks for style changes you made more than once and sets aside factual corrections and one-off changes.
+3. **You choose what it remembers.** It suggests preferences, such as “uses contractions in customer emails,” and saves only the ones you approve.
+
+Approved preferences go into a voice profile that the agent reads before later reviews. The profile is yours: it is saved in the agent's memory or in a file you control, and you can change or delete it. If your agent cannot save files or memories, it gives you the profile to keep and attach next time.
+
+If you leave an AI writing pattern in your final version, the agent does not treat it as your preference, and later reviews still flag it. If you tell the agent that a pattern is deliberate, it can leave the pattern in place, but it still mentions it.
+
+Most agents see your saved edits only when they next open the document, so ask for another look when you finish. Some apps do not show the agent your edits at all; in that case, paste the final version into the chat. To turn this off, tell the agent not to learn from your edits.
 
 ## Priority model
 

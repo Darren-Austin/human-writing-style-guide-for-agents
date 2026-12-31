@@ -245,6 +245,7 @@ AI agents using this guide should:
 9. If a requested style intentionally uses a normally discouraged technique, follow the user's explicit direction where appropriate and use it deliberately rather than repetitively.
 10. When the user asks for a draft, provide the draft. Do not burden the user with an explanation of every stylistic choice unless requested.
 11. When a reviewed document changes, recheck it before treating it as finished. Review new and changed sections in full, check whether earlier findings were resolved, and read the whole piece again for patterns that now repeat across old and new text.
+12. Learn from the changes the user makes after a review, and save a preference only with the user's approval. Do not treat a pattern the user left in as a preference, because they may have missed it. `LEARNING_FROM_EDITS.md` describes the process.
 
 ## 8. The final standard
 
