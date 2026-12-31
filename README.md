@@ -41,20 +41,32 @@ Choose the integration method that fits your environment.
 
 #### Option 1: Install the skill
 
-The skill follows the [Agent Skills](https://agentskills.io/) format. In environments that support the Skills CLI, install it with:
+The skill follows the [Agent Skills](https://agentskills.io/) format and provides two workflows:
+
+- **Edit:** revise a draft with the minimum effective changes, preserve the author's voice, and evaluate the result.
+- **Detect:** report specific patterns with short quotations and explanations, without rewriting or guessing whether AI wrote the text.
+
+**Claude app (web or desktop)**
+
+1. Download [`human-writing-style.skill`](https://github.com/Darren-Austin/human-writing-style-guide-for-agents/releases/latest/download/human-writing-style.skill). This link always gives you the latest release.
+2. In Claude, open **Settings**, then **Capabilities**, and turn on **Code execution and file creation**. Some layouts call it **Create and edit files**. On a Team or Enterprise plan, an owner may need to turn it on.
+3. Go to [claude.ai/plugins](https://claude.ai/plugins), select **Add**, then **Upload plugin**, and choose the file. If your sidebar shows **Customize** instead of **Plugins**, go to **Customize > Skills**, select **+**, then **Create skill**, then **Upload a skill**.
+
+Claude's help page asks for a ZIP file. A `.skill` file is a ZIP file with a different ending, so if Claude does not accept it, change the ending from `.skill` to `.zip` and upload it again. Menu names change, so check [Claude's help page](https://support.claude.com/en/articles/12512180-use-skills-in-claude) if these do not match what you see.
+
+**Claude Code, Codex, and other coding agents**
+
+With [Node.js](https://nodejs.org/) installed, run this in a terminal:
 
 ```bash
 npx skills add Darren-Austin/human-writing-style-guide-for-agents --skill human-writing-style --global
 ```
 
-The skill provides two workflows:
-
-- **Edit:** revise a draft with the minimum effective changes, preserve the author's voice, and evaluate the result.
-- **Detect:** report specific patterns with short quotations and explanations, without rewriting or guessing whether AI wrote the text.
-
 The Skills CLI and each agent have their own compatibility and discovery requirements. See the [Skills CLI documentation](https://github.com/vercel-labs/skills) and your agent's documentation if the command is not supported.
 
-To see which version you have, ask your agent or look for the version number near the top of the installed `SKILL.md`. Copies from v1.2.0 or earlier have no number. Compare yours with the [latest release](https://github.com/Darren-Austin/human-writing-style-guide-for-agents/releases/latest). Publishing a release does not update installed copies, so reinstall the skill to get a newer version.
+**If you cannot install skills**
+
+Paste Text B from [`ALWAYS_ON_INSTRUCTIONS.md`](ALWAYS_ON_INSTRUCTIONS.md) into your agent's instructions. It is a shorter version of the guide.
 
 #### Option 2: Add the guide to a project repository
 
@@ -77,6 +89,32 @@ For tools that support persistent instructions or project knowledge:
 If your agent already has project-level instructions, add a directive rather than replacing them:
 
 > Apply the Human Writing Style Guide for Agents as a supplement to the existing brand voice and project instructions. Use the Edit workflow when asked to revise text and the Detect workflow when asked to assess text without changing it. Consult the full guide and examples, and evaluate edited work using the editorial checklist. Preserve the author's voice and do not mechanically rewrite acceptable prose.
+
+### Get updates
+
+The skill does not update itself, so you can see what changed before you install a new version.
+
+**Get notified.** On [this repository's page](https://github.com/Darren-Austin/human-writing-style-guide-for-agents), select **Watch**, then **Custom**, then **Releases**, and apply the change. GitHub then notifies you of each new release. You need a free GitHub account.
+
+**Check your version.** Ask your agent which version of the human-writing-style skill it has, or look near the top of the installed `SKILL.md`. Copies from v1.2.0 or earlier have no number. Compare yours with the [latest release](https://github.com/Darren-Austin/human-writing-style-guide-for-agents/releases/latest).
+
+**Update when you choose.**
+
+- **Claude app:** download the [latest skill file](https://github.com/Darren-Austin/human-writing-style-guide-for-agents/releases/latest/download/human-writing-style.skill) and upload it as you did the first time. If Claude says the skill already exists, choose to replace it. If the skill's menu in Claude offers an update, you can use that instead.
+- **Skills CLI:** the first command looks for a new version without installing it, and the second installs it.
+
+  ```bash
+  npx skills check human-writing-style --global
+  npx skills update human-writing-style --global
+  ```
+
+  These commands follow this repository's `main` branch, which can be ahead of the latest release.
+
+### Privacy
+
+The skill is a set of text files. It does not contact the author, collect data, or check for updates by itself. If you approve preferences for a [voice profile](#learning-from-your-edits), your agent saves them in its own memory or in a file you control. It may also keep a copy of a reviewed document beside the profile until it has compared your final version. None of this is sent to the author.
+
+The tools you use with the skill have their own privacy terms. Your agent handles your text as it does in any other task. The separate `npx skills` tool [collects anonymous usage data](https://github.com/vercel-labs/skills/blob/main/docs/troubleshooting.md#telemetry) for its own makers. To turn that off, set the environment variable `DISABLE_TELEMETRY=1`, which also turns off the tool's security audit checks.
 
 ### Apply it to every writing task
 

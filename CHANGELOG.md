@@ -4,6 +4,14 @@
 
 No changes yet.
 
+## v1.4.1 – 2026-12-31
+
+- Added Claude app install steps to the README, with a direct link to the latest skill file.
+- Added README steps for getting notified of releases, checking your version, and updating the skill.
+- Added a privacy statement covering the skill, the voice profile, and the separate `npx skills` tool.
+- Added a contribution guide step to attach the skill file to each release, because the download link depends on it.
+- The skill's writing guidance has not changed since v1.4.0.
+
 ## v1.4.0 – 2026-12-31
 
 - Added a way for agents to learn from the edits a user makes after a review. The agent reads the saved version when it can open the document, and asks for the final version when it cannot.

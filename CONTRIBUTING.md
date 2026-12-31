@@ -37,6 +37,7 @@ Good contributions make the guide more accurate, practical, clear, and useful ac
 - The skill's version appears twice in `SKILL.md`: in the `metadata` block and under the title. Keep the two the same.
 - When a change to the skill merges ahead of a release, set the version to the next number with `-dev`, such as `1.4.0-dev`, so a copy installed from `main` is not mistaken for a release.
 - For a release, move the Unreleased entries under the new version number and date, and set the same number in `SKILL.md`.
+- Attach the packaged skill to each release as `human-writing-style.skill`. The download link in the README depends on that exact file name.
 
 ## Editorial standard
 
