@@ -23,6 +23,8 @@ Natural writing can be formal, technical, precise, warm, concise, detailed, or c
 - [`AGENTS.md`](AGENTS.md) — entry point for agents that recognize this convention.
 - [`skills/human-writing-style/SKILL.md`](skills/human-writing-style/SKILL.md) — installable Agent Skills package.
 - [`skills/human-writing-style/references/evaluation.md`](skills/human-writing-style/references/evaluation.md) — detailed pass/fail evaluation.
+- [`skills/human-writing-style/references/LEARNING_FROM_EDITS.md`](skills/human-writing-style/references/LEARNING_FROM_EDITS.md) — how the agent learns from your edits and keeps a voice profile.
+- [`ALWAYS_ON_INSTRUCTIONS.md`](ALWAYS_ON_INSTRUCTIONS.md) — text to paste into your agent's instructions so the guide applies to every writing task.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — contribution guidance.
 - [`CHANGELOG.md`](CHANGELOG.md) — project history.
 - [`LICENSE`](LICENSE) — Creative Commons Attribution 4.0 International for the written material.
@@ -66,7 +68,7 @@ For coding agents that recognize `AGENTS.md`:
 
 For tools that support persistent instructions or project knowledge:
 
-1. Add the contents of `AGENT_INSTRUCTIONS.md` to the agent's instruction field.
+1. Add the contents of `AGENT_INSTRUCTIONS.md` to the agent's instruction field. If the field is too short for it, use Text B in [`ALWAYS_ON_INSTRUCTIONS.md`](ALWAYS_ON_INSTRUCTIONS.md).
 2. Make the full guide, checklist, and examples available as reference files.
 3. Ask the agent to use Edit when you request a revision and Detect when you request an assessment without changes.
 
@@ -75,6 +77,10 @@ For tools that support persistent instructions or project knowledge:
 If your agent already has project-level instructions, add a directive rather than replacing them:
 
 > Apply the Human Writing Style Guide for Agents as a supplement to the existing brand voice and project instructions. Use the Edit workflow when asked to revise text and the Detect workflow when asked to assess text without changing it. Consult the full guide and examples, and evaluate edited work using the editorial checklist. Preserve the author's voice and do not mechanically rewrite acceptable prose.
+
+### Apply it to every writing task
+
+Agents decide when to use a skill, so they may sometimes skip it. If you want the guide applied whenever you ask for writing, paste a short text into your Claude, ChatGPT, or other agent's instructions. [`ALWAYS_ON_INSTRUCTIONS.md`](ALWAYS_ON_INSTRUCTIONS.md) has one version for people who installed the skill and one for people who cannot, and shows where each product keeps this setting.
 
 ### Working with an existing brand voice
 
@@ -97,6 +103,20 @@ Name a level when you ask for an edit, such as “do a light edit of this memo.�
 At every level, the agent reports any overclaim it narrowed, and any Priority 1 pattern it kept and why.
 
 When a document changes after a review, ask the agent to recheck it. It reviews the new and changed sections, checks whether earlier findings were resolved, and looks for patterns that now repeat across the whole piece.
+
+## Learning from your edits
+
+The agent can learn how you write from the changes you make after a review.
+
+1. **Finish the document.** If you edit it somewhere the agent can open, such as a shared artifact or a connected folder, save your changes there. Otherwise, the agent asks you to share your final version.
+2. **The agent compares the versions.** It looks for style changes you made more than once and sets aside factual corrections and one-off changes.
+3. **You choose what it remembers.** It suggests preferences, such as “uses contractions in customer emails,” and saves only the ones you approve.
+
+Approved preferences go into a voice profile that the agent reads before later reviews. The profile is yours: it is saved in the agent's memory or in a file you control, and you can change or delete it. If your agent cannot save files or memories, it gives you the profile to keep and attach next time.
+
+If you leave an AI writing pattern in your final version, the agent does not treat it as your preference, and later reviews still flag it. If you tell the agent that a pattern is deliberate, it can leave the pattern in place, but it still mentions it.
+
+Most agents see your saved edits only when they next open the document, so ask for another look when you finish. Some apps do not show the agent your edits at all; in that case, paste the final version into the chat. To turn this off, tell the agent not to learn from your edits.
 
 ## Priority model
 

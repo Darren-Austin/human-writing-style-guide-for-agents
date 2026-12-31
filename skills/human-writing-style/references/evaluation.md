@@ -20,7 +20,7 @@ Fix material failures and repeat the evaluation. Do not change acceptable prose 
 
 6. Would the author reasonably recognize the revised text as their own?
 7. Are distinctive vocabulary, cadence, formality, humor, directness, and personality retained where appropriate?
-8. Does the piece follow supplied brand, house-style, audience, and format requirements?
+8. Does the piece follow supplied brand, house-style, audience, and format requirements? If the user has a saved voice profile, were its preferences applied where they fit, without skipping any pattern check?
 9. Has the agent avoided making professional writing artificially casual or making conversational writing artificially corporate?
 
 ## 3. Editing discipline

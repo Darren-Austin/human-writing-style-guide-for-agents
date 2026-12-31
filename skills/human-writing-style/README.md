@@ -14,10 +14,14 @@ You can also ask a supported coding agent to install the skill from:
 
 `https://github.com/Darren-Austin/human-writing-style-guide-for-agents/tree/main/skills/human-writing-style`
 
+To have it used for every writing task, paste the text in [`ALWAYS_ON_INSTRUCTIONS.md`](https://github.com/Darren-Austin/human-writing-style-guide-for-agents/blob/main/ALWAYS_ON_INSTRUCTIONS.md) into your agent's instructions.
+
 ## Workflows
 
 - **Edit:** Make the minimum effective changes, preserve the author's voice and supported meaning, then complete the pass/fail evaluation.
 - **Detect:** Identify specific patterns with short quotations and explanations. Do not rewrite the text or claim that patterns prove AI authorship.
+
+After either workflow, the agent offers to learn from your final version. It saves only the preferences you approve, in a voice profile that stays with you. Patterns you leave in are still flagged in later reviews. See `references/LEARNING_FROM_EDITS.md`.
 
 The skill instructions are in `SKILL.md`. The detailed evaluation is in `references/evaluation.md`.
 

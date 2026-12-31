@@ -15,6 +15,7 @@ For AI-assisted editing, mark each applicable check **PASS**, **FAIL**, or **NOT
 - [ ] **No overcorrection — PASS/FAIL:** Has the edit avoided flattening the writing, making it artificially casual, or replacing one formula with another?
 - [ ] **Evidence and uncertainty — PASS/FAIL:** Are claims and attributions supported? Are facts, interpretations, recommendations, and assumptions distinguishable where necessary?
 - [ ] **Recheck after changes — PASS/FAIL:** If the document changed after an earlier review, were new and changed sections reviewed in full, and was each available earlier finding checked?
+- [ ] **Voice profile — PASS/FAIL:** If the user has a saved voice profile, were its preferences applied where they fit, without skipping any pattern check? Were patterns it lists as kept on purpose still reported?
 - [ ] **Completeness — PASS/FAIL:** Does the response include the requested deliverable and retain material content?
 
 ## B. High-priority pattern review

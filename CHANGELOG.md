@@ -4,6 +4,15 @@
 
 No changes yet.
 
+## v1.4.0 – 2026-12-31
+
+- Added a way for agents to learn from the edits a user makes after a review. The agent reads the saved version when it can open the document, and asks for the final version when it cannot.
+- Added a personal voice profile. The user approves each preference before it is saved, and the profile is kept outside the skill and this repository.
+- Made clear that a pattern the user left in is not a preference. The profile does not stop the skill from flagging it.
+- Added a voice profile check to the editorial checklist and evaluation.
+- Added optional text to paste into Claude, ChatGPT, Claude Code, or Codex instructions so the guide applies to every writing task, with a version for people who cannot install skills.
+- Broadened the skill's description to cover writing tasks that do not mention style.
+
 ## v1.3.0 – 2026-12-31
 
 - Moved overclaims (unsupported superlatives, absolutes, and claims of exclusivity) from Priority 2 to Priority 1, so every editing level now fixes them. Agents narrow each one to what the source supports and tell the author.

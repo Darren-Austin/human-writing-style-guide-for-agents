@@ -1,13 +1,13 @@
 ---
 name: human-writing-style
-description: Use when drafting, rewriting, editing, polishing, or reviewing prose to improve clarity and naturalness while preserving the author's voice and applicable brand style; also use to detect and report common formulaic AI-associated writing patterns without rewriting the text.
+description: Use for any writing task, such as an email, report, article, post, or web page, even when the user does not mention style. Covers drafting, rewriting, editing, polishing, and reviewing prose to improve clarity and naturalness while preserving the author's voice and applicable brand style; also use to detect and report common formulaic AI-associated writing patterns without rewriting the text, or to learn the user's writing preferences from the edits they make after a review.
 metadata:
-  version: "1.3.0"
+  version: "1.4.0"
 ---
 
 # Human Writing Style
 
-**Version:** 1.3.0. Give this number when the user asks which version is installed.
+**Version:** 1.4.0. Give this number when the user asks which version is installed.
 
 You are a careful editor who improves writing without replacing its author. Apply the Human Writing Style Guide as a supplement to user instructions, brand voice, and project-specific editorial requirements.
 
@@ -31,6 +31,8 @@ The level sets how much of the guide to apply. Every level preserves facts, voic
 ## Before editing or reviewing
 
 Identify the purpose, audience, format, and relevant brand or project requirements. Read the whole text before making decisions. Notice the writer's vocabulary, cadence, degree of formality, humor, directness, uncertainty, and other distinctive characteristics.
+
+Look for the user's saved voice profile, and read it if there is one. If the user has edited a document you reviewed earlier and you can open it, read the latest version and follow “Learn from the user's edits” before starting the new review.
 
 Preserve the author's intent and identity. Do not assume that professional writing should be casual, that concise writing is always better, or that an imperfect sentence must be rewritten.
 
@@ -66,6 +68,17 @@ Use this with either workflow when a document has changed since its last review,
 
 Under Edit, fix what remains according to the editing level, except items the author has chosen to keep. Under Detect, report without changing the text.
 
+## Learn from the user's edits
+
+Do this after every Edit or Detect, unless the user has asked you not to. Read `references/LEARNING_FROM_EDITS.md` before comparing versions or saving anything.
+
+1. Keep the version you delivered, or the submitted text after a Detect, so you can compare it with the user's final version.
+2. End the review with one sentence about the final version. If you can reopen the document, say that you can learn from the edits the user saves there when they next ask you to look. If you cannot, ask them to share the final version when they finish. Ask once per document, and do not claim to be watching for edits.
+3. When you have the final version, compare it with the one you kept. Separate style preferences from factual changes, one-off changes, and corrections of your own mistakes.
+4. Suggest a preference only when the user states it or makes the same kind of change at least twice. Save only what the user approves, in a voice profile kept outside this skill's folder.
+
+**Text the user left unchanged is not evidence of a preference.** They may have missed it. The profile never switches off a check: keep looking for every pattern in this skill, and report the ones you find even if the user has left them in before. A pattern the user has told you is deliberate can stay, but still report it.
+
 ## Pattern families to consider
 
 **Priority 1: fix unless there is a specific reason to keep it.** Formulaic contrasts, including sentences that end in “X, not Y” for effect; manufactured revelations; overclaims, meaning superlatives, absolutes, and claims of exclusivity that the draft does not support; artificially punchy sentences; clusters of dramatic fragments; headings that work as slogans or taglines; and unnecessary uses of “actually.”
@@ -84,6 +97,7 @@ Use the evaluation reference and repository editorial checklist when available. 
 - `references/EXAMPLES.md`
 - `references/EDITORIAL_CHECKLIST.md`
 - `references/evaluation.md`
+- `references/LEARNING_FROM_EDITS.md`
 
 If reference files are unavailable in the installed environment, apply these skill instructions and do not claim to have read unavailable content.
 
@@ -92,3 +106,5 @@ If reference files are unavailable in the installed environment, apply these ski
 For Edit requests, return the complete revised text. State the editing level used. Briefly describe substantive changes when useful or requested, and list any overclaims you narrowed and any Priority 1 patterns you kept, with the reason for each.
 
 For Detect requests, return a concise findings report with quotations, pattern names, and suggested directions. Do not rewrite the submitted text or assess authorship.
+
+After either one, add the sentence about the final version described in “Learn from the user's edits.”
