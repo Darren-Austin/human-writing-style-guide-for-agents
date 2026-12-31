@@ -24,6 +24,7 @@ Natural writing can be formal, technical, precise, warm, concise, detailed, or c
 - [`skills/human-writing-style/SKILL.md`](skills/human-writing-style/SKILL.md) — installable Agent Skills package.
 - [`skills/human-writing-style/references/evaluation.md`](skills/human-writing-style/references/evaluation.md) — detailed pass/fail evaluation.
 - [`skills/human-writing-style/references/LEARNING_FROM_EDITS.md`](skills/human-writing-style/references/LEARNING_FROM_EDITS.md) — how the agent learns from your edits and keeps a voice profile.
+- [`ALWAYS_ON_INSTRUCTIONS.md`](ALWAYS_ON_INSTRUCTIONS.md) — text to paste into your agent's instructions so the guide applies to every writing task.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — contribution guidance.
 - [`CHANGELOG.md`](CHANGELOG.md) — project history.
 - [`LICENSE`](LICENSE) — Creative Commons Attribution 4.0 International for the written material.
@@ -67,7 +68,7 @@ For coding agents that recognize `AGENTS.md`:
 
 For tools that support persistent instructions or project knowledge:
 
-1. Add the contents of `AGENT_INSTRUCTIONS.md` to the agent's instruction field.
+1. Add the contents of `AGENT_INSTRUCTIONS.md` to the agent's instruction field. If the field is too short for it, use Text B in [`ALWAYS_ON_INSTRUCTIONS.md`](ALWAYS_ON_INSTRUCTIONS.md).
 2. Make the full guide, checklist, and examples available as reference files.
 3. Ask the agent to use Edit when you request a revision and Detect when you request an assessment without changes.
 
@@ -76,6 +77,10 @@ For tools that support persistent instructions or project knowledge:
 If your agent already has project-level instructions, add a directive rather than replacing them:
 
 > Apply the Human Writing Style Guide for Agents as a supplement to the existing brand voice and project instructions. Use the Edit workflow when asked to revise text and the Detect workflow when asked to assess text without changing it. Consult the full guide and examples, and evaluate edited work using the editorial checklist. Preserve the author's voice and do not mechanically rewrite acceptable prose.
+
+### Apply it to every writing task
+
+Agents decide when to use a skill, so they may sometimes skip it. If you want the guide applied whenever you ask for writing, paste a short text into your Claude, ChatGPT, or other agent's instructions. [`ALWAYS_ON_INSTRUCTIONS.md`](ALWAYS_ON_INSTRUCTIONS.md) has one version for people who installed the skill and one for people who cannot, and shows where each product keeps this setting.
 
 ### Working with an existing brand voice
 

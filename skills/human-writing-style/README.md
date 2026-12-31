@@ -14,6 +14,8 @@ You can also ask a supported coding agent to install the skill from:
 
 `https://github.com/Darren-Austin/human-writing-style-guide-for-agents/tree/main/skills/human-writing-style`
 
+To have it used for every writing task, paste the text in [`ALWAYS_ON_INSTRUCTIONS.md`](https://github.com/Darren-Austin/human-writing-style-guide-for-agents/blob/main/ALWAYS_ON_INSTRUCTIONS.md) into your agent's instructions.
+
 ## Workflows
 
 - **Edit:** Make the minimum effective changes, preserve the author's voice and supported meaning, then complete the pass/fail evaluation.

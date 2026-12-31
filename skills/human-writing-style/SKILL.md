@@ -1,6 +1,6 @@
 ---
 name: human-writing-style
-description: Use when drafting, rewriting, editing, polishing, or reviewing prose to improve clarity and naturalness while preserving the author's voice and applicable brand style; also use to detect and report common formulaic AI-associated writing patterns without rewriting the text, or to learn the user's writing preferences from the edits they make after a review.
+description: Use for any writing task, such as an email, report, article, post, or web page, even when the user does not mention style. Covers drafting, rewriting, editing, polishing, and reviewing prose to improve clarity and naturalness while preserving the author's voice and applicable brand style; also use to detect and report common formulaic AI-associated writing patterns without rewriting the text, or to learn the user's writing preferences from the edits they make after a review.
 metadata:
   version: "1.4.0"
 ---

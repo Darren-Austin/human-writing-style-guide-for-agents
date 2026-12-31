@@ -11,7 +11,7 @@ You need two versions to compare: the text as you left it and the text as the us
 - After an Edit, the starting version is the revision you delivered.
 - After a Detect, it is the text the user submitted.
 
-Keep the starting version where you can find it again. The conversation or the document's version history is enough when you will still have access to it. Otherwise, and only if you can write files, save a copy with the profile and tell the user where it is. Delete the copy once you have learned from it.
+Keep the starting version where you can find it again. The conversation or the document's version history is enough when you will still have access to it. Otherwise, and only if you can write files, save a copy under the document's own file name in a `delivered` folder beside the voice profile (section 6), and tell the user where it is. Look there first when the user returns to a document. Delete the copy once you have learned from it.
 
 ## 2. Get the final version
 
