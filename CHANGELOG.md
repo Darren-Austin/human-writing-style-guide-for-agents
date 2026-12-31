@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased
+
+No changes yet.
+
+## v1.3.0 – 2026-12-31
+
+- Moved overclaims (unsupported superlatives, absolutes, and claims of exclusivity) from Priority 2 to Priority 1, so every editing level now fixes them. Agents narrow each one to what the source supports and tell the author.
+- Added guidance and examples for sentences that end in “X, not Y,” including when to keep them.
+- Added a recheck step for documents that change after a review.
+- Added a version number to the skill, and instructions for checking which version is installed.
+- Added an Unreleased section to this changelog and release steps to the contribution guide.
+- Renumbered sections 3.6 to 3.18 of the full guide as 3.7 to 3.19 to make room for the new overclaims section.
+- Improved the clarity of the README introduction.
+
 ## v1.2.0 – 2026-12-27
 
 - Added Light, Standard, and Thorough editing levels, with Standard as the default.

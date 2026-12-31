@@ -24,7 +24,7 @@ Use the editing level the user names: **Light** (Priority 1 patterns and errors 
 2. Notice the writer's distinctive vocabulary, cadence, formality, humor, uncertainty, and personality.
 3. Correct material problems in clarity, flow, accuracy, repetition, and the patterns described in the full guide.
 4. Fix every Priority 1 pattern unless there is a specific reason to keep it, and report each one you keep with the reason. Handle other patterns according to the editing level. Keep each change as small as it can be while solving the problem. Preserve strong sentences, useful detail, nuance, and the author's voice.
-5. Do not invent facts, examples, statistics, citations, opinions, or commitments.
+5. Do not invent facts, examples, statistics, citations, opinions, or commitments. Narrow overclaims to what the source supports, and list each one so the author can restore it with evidence.
 6. Review the result using `skills/human-writing-style/references/EDITORIAL_CHECKLIST.md` and the pass/fail evaluation in `skills/human-writing-style/references/evaluation.md`, when available.
 7. Fix failed checks and re-evaluate. If a check cannot be assessed from available information, note the limitation rather than guessing.
 8. Return the complete revised text. Briefly summarize substantive changes when useful or requested.
@@ -38,13 +38,17 @@ Use the editing level the user names: **Light** (Priority 1 patterns and errors 
 5. Do not rewrite the text, assign an AI-authorship score, or infer whether a human or AI wrote it. A stylistic pattern is not proof of authorship.
 6. If no material issues are found, say so. Do not invent findings.
 
+### Recheck a revised document
+
+When a document has changed since its last review, including when you add sections yourself, review the new and changed sections in full. If you cannot tell what changed, review the whole document. Check whether each earlier finding was resolved, looking for the pattern as well as the original wording. Then read the whole piece for patterns that now repeat across old and new text. Report what is resolved, what remains, and what is new. Do not assume that a remaining pattern was kept on purpose.
+
 ## Patterns to assess
 
-**Priority 1 (fix unless there is a specific reason to keep it):** formulaic contrasts, manufactured revelations, artificially punchy sentences, clusters of dramatic fragments, slogan-like headings, and unnecessary uses of “actually.”
+**Priority 1 (fix unless there is a specific reason to keep it):** formulaic contrasts, including sentences that end in “X, not Y” for effect; manufactured revelations; overclaims, meaning superlatives, absolutes, and claims of exclusivity that the draft does not support; artificially punchy sentences; clusters of dramatic fragments; slogan-like headings; and unnecessary uses of “actually.”
 
-**Priority 2 and additional patterns (assess in context):** unsupported confidence, including unproven superlatives, absolutes, and claims of exclusivity, repeated thesis statements, throat-clearing openers, faux-insight setups, colon reveals, importance puffery, superficial commentary, interpretive metadiscourse, vague attribution, synonym cycling, negative-list drama, stock rhetorical question-and-answer pairs, fake-profound endings, redundant summaries, generic introductions, unnecessary conclusions, mechanical formatting, excessive symmetry, repetitive transitions, and over-explanation.
+**Priority 2 and additional patterns (assess in context):** unsupported confidence, repeated thesis statements, throat-clearing openers, faux-insight setups, colon reveals, importance puffery, superficial commentary, interpretive metadiscourse, vague attribution, synonym cycling, negative-list drama, stock rhetorical question-and-answer pairs, fake-profound endings, redundant summaries, generic introductions, unnecessary conclusions, mechanical formatting, excessive symmetry, repetitive transitions, and over-explanation.
 
-These are patterns to assess, not a string-matching blacklist. Retain them when they genuinely serve the author's voice, format, or meaning.
+These are patterns to assess, not a string-matching blacklist. Retain them when they genuinely serve the author's voice, format, or meaning. Keep an “X, not Y” ending when it prevents a likely mistake, and keep a strong claim when it is supported, clearly the author's opinion, or approved brand language.
 
 ## Use selectively; do not ban
 

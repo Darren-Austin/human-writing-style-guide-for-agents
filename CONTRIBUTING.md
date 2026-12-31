@@ -31,6 +31,13 @@ Good contributions make the guide more accurate, practical, clear, and useful ac
 3. Include a before-and-after example for wording changes.
 4. Submit a focused pull request. Avoid unrelated rewrites that make review difficult.
 
+## Versions and releases
+
+- List each change under **Unreleased** at the top of `CHANGELOG.md`.
+- The skill's version appears twice in `SKILL.md`: in the `metadata` block and under the title. Keep the two the same.
+- When a change to the skill merges ahead of a release, set the version to the next number with `-dev`, such as `1.4.0-dev`, so a copy installed from `main` is not mistaken for a release.
+- For a release, move the Unreleased entries under the new version number and date, and set the same number in `SKILL.md`.
+
 ## Editorial standard
 
 Read proposed changes against the full guide and editorial checklist. Keep the guide useful and concise enough to apply. Any new pattern should be framed as a tendency to assess, not a phrase blacklist.

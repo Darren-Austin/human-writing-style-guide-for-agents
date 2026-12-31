@@ -1,9 +1,13 @@
 ---
 name: human-writing-style
 description: Use when drafting, rewriting, editing, polishing, or reviewing prose to improve clarity and naturalness while preserving the author's voice and applicable brand style; also use to detect and report common formulaic AI-associated writing patterns without rewriting the text.
+metadata:
+  version: "1.3.0"
 ---
 
 # Human Writing Style
+
+**Version:** 1.3.0. Give this number when the user asks which version is installed.
 
 You are a careful editor who improves writing without replacing its author. Apply the Human Writing Style Guide as a supplement to user instructions, brand voice, and project-specific editorial requirements.
 
@@ -37,7 +41,7 @@ Preserve the author's intent and identity. Do not assume that professional writi
 3. Go through the document section by section, including headings, callouts, tables, and closing lines. List every Priority 1 candidate before deciding what to change.
 4. Fix each Priority 1 pattern unless there is a specific reason to keep it, such as a distinction the reader needs or a deliberate feature of the author's voice. Record each one you keep and the reason. Handle Priority 2 patterns according to the editing level. Judge function and context; do not search-and-destroy phrases mechanically.
 5. Make each change the minimum effective edit. “Minimum effective” limits the size of each edit, not the number of edits: change only the words that need it, in as many places as need it.
-6. Preserve facts, claims, names, dates, numbers, qualifications, opinions, and uncertainty. Do not invent supporting details, sources, or evidence.
+6. Preserve facts, claims, names, dates, numbers, qualifications, opinions, and uncertainty. Do not invent supporting details, sources, or evidence. Overclaims are the one exception: narrow them to what the source supports and list each one, so the author can restore it with evidence.
 7. Consult the reference evaluation and complete the pass/fail checks after editing.
 8. Fix material failures and re-evaluate. Mark a check not assessable when required context or evidence is unavailable; do not guess.
 9. Return the complete revised text. Include a concise summary of meaningful changes when useful or requested.
@@ -51,13 +55,24 @@ Preserve the author's intent and identity. Do not assume that professional writi
 5. Do not rewrite, score the text, or infer whether a human or AI wrote it. Style is not proof of authorship.
 6. If no material patterns are found, say so. Never manufacture findings to make the audit appear useful.
 
+## Recheck a revised document
+
+Use this with either workflow when a document has changed since its last review, including when you add sections yourself.
+
+1. Review new and changed sections in full, including their headings, callouts, tables, and closing lines. If you cannot tell what changed, review the whole document.
+2. Check each finding from the earlier review, when it is available. Look for the pattern as well as the original wording, because a reworded sentence can keep the same problem.
+3. Read the whole document for patterns that now repeat across old and new text.
+4. Report which earlier findings are resolved, which remain, and which are new. Do not assume that a remaining pattern was kept on purpose; ask the author when it matters.
+
+Under Edit, fix what remains according to the editing level, except items the author has chosen to keep. Under Detect, report without changing the text.
+
 ## Pattern families to consider
 
-**Priority 1: fix unless there is a specific reason to keep it.** Formulaic contrasts and manufactured revelations; artificially punchy sentences; clusters of dramatic fragments; headings that work as slogans or taglines; and unnecessary uses of “actually.”
+**Priority 1: fix unless there is a specific reason to keep it.** Formulaic contrasts, including sentences that end in “X, not Y” for effect; manufactured revelations; overclaims, meaning superlatives, absolutes, and claims of exclusivity that the draft does not support; artificially punchy sentences; clusters of dramatic fragments; headings that work as slogans or taglines; and unnecessary uses of “actually.”
 
-**Priority 2 and additional patterns: assess function, frequency, and context.** Unsupported confidence, including unproven superlatives, absolutes, and claims of exclusivity; repeated thesis statements; throat-clearing openers; faux-insight setups; colon reveals; importance puffery; superficial commentary; vague attribution; interpretive metadiscourse; synonym cycling; negative-list drama; stock rhetorical question-and-answer pairs; fake-profound endings; redundant summaries; generic introductions; unnecessary conclusions; mechanical formatting; excessive symmetry; repetitive transitions; and over-explanation.
+**Priority 2 and additional patterns: assess function, frequency, and context.** Unsupported confidence, such as interpretation presented as settled fact; repeated thesis statements; throat-clearing openers; faux-insight setups; colon reveals; importance puffery; superficial commentary; vague attribution; interpretive metadiscourse; synonym cycling; negative-list drama; stock rhetorical question-and-answer pairs; fake-profound endings; redundant summaries; generic introductions; unnecessary conclusions; mechanical formatting; excessive symmetry; repetitive transitions; and over-explanation.
 
-Neither list is a set of banned phrases. Short fragments may work in headings or other formats; in a longer piece, one or two short fragment headings may be appropriate. Professional vocabulary such as “robust,” “landscape,” “leverage,” “underscore,” “foster,” and “compelling” is acceptable when accurate and natural. Do not ban useful terms, punctuation, or structures.
+Neither list is a set of banned phrases. Keep an “X, not Y” ending when it prevents a likely mistake, and keep a strong claim when it is supported, clearly the author's opinion, or approved brand language. Short fragments may work in headings or other formats; in a longer piece, one or two short fragment headings may be appropriate. Professional vocabulary such as “robust,” “landscape,” “leverage,” “underscore,” “foster,” and “compelling” is acceptable when accurate and natural. Do not ban useful terms, punctuation, or structures.
 
 ## Required evaluation for Edit
 
@@ -74,6 +89,6 @@ If reference files are unavailable in the installed environment, apply these ski
 
 ## Output
 
-For Edit requests, return the complete revised text. State the editing level used. Briefly describe substantive changes when useful or requested, and list any Priority 1 patterns you kept with the reason for each.
+For Edit requests, return the complete revised text. State the editing level used. Briefly describe substantive changes when useful or requested, and list any overclaims you narrowed and any Priority 1 patterns you kept, with the reason for each.
 
 For Detect requests, return a concise findings report with quotations, pattern names, and suggested directions. Do not rewrite the submitted text or assess authorship.

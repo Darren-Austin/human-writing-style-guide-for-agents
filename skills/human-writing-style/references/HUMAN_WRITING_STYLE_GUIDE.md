@@ -29,10 +29,13 @@ Avoid constructions that set up a predictable contrast or pretend to reveal a de
 - “The problem isn't X. The problem is Y.”
 - “The real issue isn't X. It's Y.”
 - “This isn't about X. It's about Y.”
+- “It's X, not Y,” when the ending is there for effect
 
 Do not simply replace these with a close variation. The problem is the rhetorical formula, not one exact phrase. Repeatedly reframing a point as a correction, revelation, or reversal creates an artificial sense of drama and can sound condescending.
 
 **Preferred approach:** State the actual point directly. If there is a meaningful distinction, explain it plainly and specifically. Use contrast only when the comparison is genuinely necessary to the reasoning.
+
+**Sentences that end in “X, not Y”:** This form is easy to miss because it is short and often sits at the end of a paragraph. Ask whether a reader might otherwise believe or choose Y. In “Send the form to payroll, not HR,” the ending prevents a mistake, so keep it. In “We build partnerships, not products,” nobody needed the correction, so say what the company does. Check how often the form appears as well, since several useful contrasts close together can still read as a formula.
 
 #### 3.2 Artificially punchy sentences
 
@@ -62,81 +65,89 @@ Review every use of **“actually.”** It is often unnecessary and can sound se
 
 Delete it when the sentence retains its meaning. Keep it when it conveys a real distinction, correction, or contrast that cannot be expressed as clearly without it. Do not use it as conversational filler.
 
+#### 3.6 Overclaims
+
+An overclaim is a superlative, absolute, or claim of exclusivity that the draft does not support: “the best,” “the only,” “nobody else offers this,” “always,” “guaranteed.” Check headings, callouts, and summaries as well as body text. One unsupported claim can make readers doubt the accurate statements around it.
+
+**Preferred approach:** Narrow the claim to what the source supports, or replace it with the fact behind it. Do not invent evidence to save it. Tell the author which claims you narrowed, because they may have evidence that is not in the draft.
+
+Keep a strong claim when the draft or a cited source supports it, when it is clearly the author's opinion, or when it is approved brand language. If you keep one without support, report it with the reason. Everyday uses of words such as “best,” “only,” and “never” are not overclaims: “Only managers can approve refunds” is a rule.
+
 ### Priority 2: Use selectively and avoid repetition
 
 These techniques are legitimate. They become distracting when they dominate the piece or appear without a clear purpose.
 
-#### 3.6 Repeating the thesis or central point
+#### 3.7 Repeating the thesis or central point
 
 State the main idea clearly, then develop it. Do not repeatedly restate the same claim in the introduction, section openings, transitions, summary, and conclusion unless the format genuinely requires reinforcement.
 
 When a point reappears, it should add something: evidence, a consequence, a qualification, or a practical implication. If it merely repeats what the reader has just read, remove or consolidate it.
 
-#### 3.7 Over-structuring and excessive sectioning
+#### 3.8 Over-structuring and excessive sectioning
 
 Use headings and subheadings to help readers navigate substantial material. Avoid creating a new section for every small observation or splitting a short document into a large number of tiny sections.
 
 Choose a structure that fits the material. A short email may need no headings. A long policy document may need several levels. Lists and tables are useful when they make information easier to scan, not as automatic formatting for every set of related sentences.
 
-#### 3.8 Over-explaining
+#### 3.9 Over-explaining
 
 Give readers the context they need, but do not explain the same point several times in slightly different language. Avoid lengthy preambles, repeated qualifications, and conclusions that simply paraphrase the entire document.
 
 Do not assume that every statement needs an explanation, example, caveat, and summary. Add those elements when they answer a likely reader question or prevent a material misunderstanding.
 
-#### 3.9 Formulaic introductions and conclusions
+#### 3.10 Formulaic introductions and conclusions
 
 Avoid generic openings that delay the subject, such as broad declarations about how rapidly the world is changing or how important a topic has become, unless that context is relevant and supported.
 
 Likewise, do not add a conclusion merely to announce that the document has reached its conclusion. End when the reader has the information or next step they need. For longer analytical work, a concise synthesis may be valuable if it adds clarity rather than repeating the body.
 
-#### 3.10 Repeated parallel constructions and three-part lists
+#### 3.11 Repeated parallel constructions and three-part lists
 
 Parallel structure and groups of three are useful rhetorical tools. They become conspicuous when used repeatedly to make every point sound memorable or complete.
 
 Use parallel phrasing when it improves comparison or readability. Do not force unrelated ideas into a three-part sequence, or make every paragraph end with a balanced trio.
 
-#### 3.11 Overly polished or uniform cadence
+#### 3.12 Overly polished or uniform cadence
 
 A piece can feel artificial when every sentence has similar length, every paragraph has the same shape, and every section follows the same rhetorical pattern. Allow the writing to reflect the material. A complex point may need a longer sentence; a straightforward instruction may need a short one.
 
 Do not manufacture variety by randomly changing sentence lengths. Aim for a rhythm that follows the ideas.
 
-#### 3.12 Repetitive transitions and signposting
+#### 3.13 Repetitive transitions and signposting
 
 Transitions such as “Additionally,” “Furthermore,” “In conclusion,” and “It is important to note” are not inherently wrong. Use them when they help readers understand the relationship between ideas. Remove them when the relationship is already clear or when the phrase adds no information.
 
 Avoid beginning successive paragraphs with the same transition or relying on stock phrases to make every connection explicit.
 
-#### 3.13 Generic business language and fashionable terminology
+#### 3.14 Generic business language and fashionable terminology
 
 Do not automatically replace plain language with fashionable terms, inflated business vocabulary, or abstract phrases. At the same time, do not ban sophisticated, industry-specific, or familiar professional vocabulary. Words such as “robust,” “landscape,” “leverage,” “underscore,” “foster,” and “compelling” are acceptable when they express the intended idea accurately and naturally.
 
 The issue is unnecessary or repetitive use, or choosing a broad term when a more precise description would help the reader. Retain established technical terms and useful professional vocabulary when they are more accurate or familiar than a plain-language substitute.
 
-#### 3.14 Unsupported confidence and artificial authority
+#### 3.15 Unsupported confidence and artificial authority
 
-Do not make claims sound more certain than the evidence allows. Avoid presenting an interpretation as settled fact, using grand claims without support, or implying that a recommendation is universally applicable when it depends on context.
+Do not make claims sound more certain than the evidence allows. Avoid presenting an interpretation as settled fact or implying that a recommendation is universally applicable when it depends on context.
 
-State what is known, what is inferred, and what remains uncertain when those distinctions matter. Direct writing can still be appropriately qualified.
+State what is known, what is inferred, and what remains uncertain when those distinctions matter. Direct writing can still be appropriately qualified. For unsupported superlatives, absolutes, and claims of exclusivity, see 3.6.
 
-#### 3.15 Artificial balance and unnecessary both-sides framing
+#### 3.16 Artificial balance and unnecessary both-sides framing
 
 Do not create a symmetrical argument merely because it sounds measured. Give alternatives fair treatment when they are genuinely relevant, but do not invent equivalence between positions with materially different evidence or importance.
 
 Acknowledge trade-offs that affect the decision. Avoid adding a counterpoint simply to make every paragraph appear balanced.
 
-#### 3.16 Excessive emphasis and rhetorical questions
+#### 3.17 Excessive emphasis and rhetorical questions
 
 Use bold, italics, capitalization, exclamation marks, and rhetorical questions sparingly. They should guide attention or serve a clear voice, not compensate for weak structure or ordinary information.
 
 A genuine question can engage the reader or introduce an issue. A sequence of questions whose answers are immediately supplied can feel staged.
 
-#### 3.17 Parenthetical asides and digressions
+#### 3.18 Parenthetical asides and digressions
 
 Parentheses can keep useful qualifications close to the relevant point. Too many asides interrupt the main line of thought. Move essential information into the sentence; remove details that are not needed by the reader.
 
-### 3.18 Additional patterns that can make writing feel AI-generated
+### 3.19 Additional patterns that can make writing feel AI-generated
 
 The following patterns are worth checking because they can create an impression of manufactured insight, emphasis, or authority. They are not banned strings. Evaluate their function, accuracy, frequency, and fit with the author's voice.
 
@@ -171,7 +182,7 @@ These choices are not problems in themselves. Do not remove them automatically b
 
 Editing should improve the writing without replacing the author.
 
-- Preserve the author's meaning, point of view, level of certainty, and intended audience.
+- Preserve the author's meaning, point of view, level of certainty, and intended audience. Narrowing an overclaim (3.6) is an exception, and the author should be told about it.
 - Retain distinctive vocabulary, personality, and appropriate stylistic choices.
 - Follow the organization's brand voice and style guide where provided.
 - Do not make every writer sound like the same neutral corporate narrator.
@@ -233,6 +244,7 @@ AI agents using this guide should:
 8. Fix clear violations, but do not mechanically rewrite every sentence or remove legitimate stylistic choices.
 9. If a requested style intentionally uses a normally discouraged technique, follow the user's explicit direction where appropriate and use it deliberately rather than repetitively.
 10. When the user asks for a draft, provide the draft. Do not burden the user with an explanation of every stylistic choice unless requested.
+11. When a reviewed document changes, recheck it before treating it as finished. Review new and changed sections in full, check whether earlier findings were resolved, and read the whole piece again for patterns that now repeat across old and new text.
 
 ## 8. The final standard
 
