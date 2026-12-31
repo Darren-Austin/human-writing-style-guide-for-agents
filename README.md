@@ -52,6 +52,8 @@ The skill provides two workflows:
 
 The Skills CLI and each agent have their own compatibility and discovery requirements. See the [Skills CLI documentation](https://github.com/vercel-labs/skills) and your agent's documentation if the command is not supported.
 
+To see which version you have, ask your agent or look for the version number near the top of the installed `SKILL.md`. Copies from v1.2.0 or earlier have no number. Compare yours with the [latest release](https://github.com/Darren-Austin/human-writing-style-guide-for-agents/releases/latest). Publishing a release does not update installed copies, so reinstall the skill to get a newer version.
+
 #### Option 2: Add the guide to a project repository
 
 For coding agents that recognize `AGENTS.md`:
@@ -88,15 +90,17 @@ Your brand guide defines how your organization communicates. This guide adds edi
 
 Name a level when you ask for an edit, such as “do a light edit of this memo.”
 
-- **Light:** Priority 1 patterns and errors only.
+- **Light:** Priority 1 patterns and errors only. Priority 1 includes overclaims, such as an unsupported “the only” or “the best.”
 - **Standard (default):** also fixes Priority 2 patterns that repeat, distract, or overstate the evidence.
 - **Thorough:** also tightens structure, repetition, and flow throughout.
 
-At every level, the agent reports any Priority 1 pattern it kept and why.
+At every level, the agent reports any overclaim it narrowed, and any Priority 1 pattern it kept and why.
+
+When a document changes after a review, ask the agent to recheck it. It reviews the new and changed sections, checks whether earlier findings were resolved, and looks for patterns that now repeat across the whole piece.
 
 ## Priority model
 
-1. **Avoid:** patterns that reliably make writing sound artificial, theatrical, or condescending.
+1. **Avoid:** patterns that reliably make writing sound artificial, theatrical, or condescending, or that claim more than the evidence supports.
 2. **Use selectively:** legitimate techniques that become distracting through repetition or unnecessary use.
 3. **Follow context and house style:** choices determined by author, audience, subject, brand, and format. Words such as “robust,” “landscape,” “leverage,” “underscore,” “foster,” and “compelling” are not prohibited; judge them by meaning and use.
 

@@ -14,6 +14,22 @@ These examples are illustrative. The alternatives are not universal templates; c
 
 **Why:** The revision explains what the tool does instead of using a familiar rhetorical contrast and an inflated claim.
 
+**Avoid: a contrast added to the end of the sentence**
+
+> Our onboarding program is built around people, not paperwork.
+
+**Prefer**
+
+> New hires complete their forms online before the first day, so they can spend that day meeting their team.
+
+**Why:** Nobody would assume the program was built around paperwork, so the ending adds emphasis without information. The revision assumes the source describes the online forms.
+
+**When to keep it**
+
+> Submit the invoice to accounts payable, not to your manager.
+
+The ending prevents a likely mistake.
+
 ## 2. Manufactured revelation
 
 **Avoid**
@@ -270,6 +286,24 @@ A short introduction followed by a compact list of the changes and a clear next 
 > The revised process will take effect on 1 April. Managers should complete staff training by 21 March.
 
 **Why:** The revised ending gives the reader the practical information they need.
+
+## 23. Overclaims
+
+**Avoid**
+
+> No other clinic offers this level of care.
+
+**Prefer**
+
+> The clinic offers same-day appointments and a nurse phone line that is open until 10 p.m.
+
+**Why:** The original makes a claim about every other clinic without evidence. The revision uses facts from elsewhere in the source. If the source has no such facts, narrow the claim or ask the author for support; do not invent details.
+
+**When to keep it**
+
+> Ours is the only clinic in the county with an MRI scanner, according to the state's 2026 equipment register.
+
+The claim is specific and names a source that readers can check.
 
 ## Important note about these examples
 

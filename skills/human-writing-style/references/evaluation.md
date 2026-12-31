@@ -11,7 +11,7 @@ Fix material failures and repeat the evaluation. Do not change acceptable prose 
 ## 1. Meaning and evidence
 
 1. Does the revision preserve the original purpose and intended message?
-2. Are facts, names, dates, quantities, quotations, claims, and commitments supported by the source or user-provided information?
+2. Are facts, names, dates, quantities, quotations, claims, and commitments supported by the source or user-provided information? Were narrowed overclaims reported to the author?
 3. Are material qualifications, limitations, uncertainty, and distinctions retained?
 4. Has the agent avoided introducing unsupported claims, examples, citations, or opinions?
 5. Are attributions specific enough to verify, or appropriately qualified when the source is unavailable?
@@ -33,16 +33,17 @@ Fix material failures and repeat the evaluation. Do not change acceptable prose 
 ## 4. Clarity and pattern review
 
 14. Can the intended reader follow the content and any required action?
-15. Has every Priority 1 pattern (formulaic contrasts and manufactured revelations, artificially punchy sentences, dramatic fragment clusters, slogan-like headings, unnecessary “actually”) been fixed, or kept for a stated reason? Check section by section, and do not mark this PASS without that list. Are other clear instances of unsupported confidence, repeated thesis statements, faux revelations, throat-clearing, colon reveals, importance puffery, superficial commentary, vague attribution, synonym cycling, and fake-profound endings addressed where they add no value?
+15. Has every Priority 1 pattern (formulaic contrasts, including “X, not Y” endings used for effect, manufactured revelations, overclaims, artificially punchy sentences, dramatic fragment clusters, slogan-like headings, unnecessary “actually”) been fixed, or kept for a stated reason? Check section by section, and do not mark this PASS without that list. Are other clear instances of unsupported confidence, repeated thesis statements, faux revelations, throat-clearing, colon reveals, importance puffery, superficial commentary, vague attribution, synonym cycling, and fake-profound endings addressed where they add no value?
 16. Are headings descriptive and proportionate to the document?
 17. Are sentence and paragraph patterns varied naturally, without artificially manufacturing rhythm?
 18. Are formatting, punctuation, lists, and emphasis appropriate to the document and its house style?
 
-## 5. Completeness
+## 5. Completeness and rechecking
 
-19. Does the response include the complete deliverable requested by the user?
-20. Are all requested sections, constraints, and essential details retained?
-21. Does any explanation of edits accurately describe what changed, without exaggerating the extent or impact?
+19. If the document changed after an earlier review, were new and changed sections reviewed in full, and was each available earlier finding checked?
+20. Does the response include the complete deliverable requested by the user?
+21. Are all requested sections, constraints, and essential details retained?
+22. Does any explanation of edits accurately describe what changed, without exaggerating the extent or impact?
 
 ## 6. Decision
 
