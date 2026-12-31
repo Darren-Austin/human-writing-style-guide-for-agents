@@ -10,6 +10,8 @@ Using the Skills CLI:
 npx skills add Darren-Austin/human-writing-style-guide-for-agents --skill human-writing-style --global
 ```
 
+For the Claude app, download [`human-writing-style.skill`](https://github.com/Darren-Austin/human-writing-style-guide-for-agents/releases/latest/download/human-writing-style.skill) and follow the [install steps](https://github.com/Darren-Austin/human-writing-style-guide-for-agents#option-1-install-the-skill). The main README also covers [updates](https://github.com/Darren-Austin/human-writing-style-guide-for-agents#get-updates) and [privacy](https://github.com/Darren-Austin/human-writing-style-guide-for-agents#privacy).
+
 You can also ask a supported coding agent to install the skill from:
 
 `https://github.com/Darren-Austin/human-writing-style-guide-for-agents/tree/main/skills/human-writing-style`
